@@ -13,20 +13,19 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 02
-  server: 129.154.61.196
-  port: 800
+  server: 211.178.105.134
+  port: 6123
   udp: true
-  type: vmess
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
+  type: ss
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
 - name: 🇰🇷 韩国 (South Korea) 03
   server: 152.70.237.123
   port: 2053
   udp: true
   type: hysteria2
   password: maintell
-  sni: bing.com
+  sni: 152.70.237.123
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 04
   server: 132.226.226.189
@@ -34,9 +33,61 @@ proxies:
   udp: true
   type: hysteria2
   password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189
+  sni: www.bing.com
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 05
+  server: 193.122.106.29
+  port: 20000
+  udp: true
+  type: hysteria2
+  password: C0DD7bgChaltqnh/T2az6ijM
+  sni: hy2-kr.whuiy.xyz
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: C0DD7bgChaltqnh/T2az6ijM
+- name: 🇰🇷 韩国 (South Korea) 06
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 07
+  server: 152.69.231.175
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 152.69.231.175
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 08
+  server: 43.164.191.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  tls: true
+  servername: krd.80782636.xyz
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /kw7x2mq9
+    headers:
+      Host: krd.80782636.xyz
+- name: 🇰🇷 韩国 (South Korea) 09
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152.67.200.82
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 10
   server: 132.145.80.230
   port: 80
   udp: true
@@ -49,36 +100,6 @@ proxies:
     path: /cctv13.m3u8
     headers:
       Host: 132.145.80.230
-- name: 🇰🇷 韩国 (South Korea) 06
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 (South Korea) 07
-  server: 152.69.231.175
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 152.69.231.175
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08
-  server: 43.155.208.90
-  port: 443
-  udp: true
-  type: vless
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
-  servername: w.fugui.us
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,6 +113,8 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 06
   - 🇰🇷 韩国 (South Korea) 07
   - 🇰🇷 韩国 (South Korea) 08
+  - 🇰🇷 韩国 (South Korea) 09
+  - 🇰🇷 韩国 (South Korea) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,5 +128,7 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 06
   - 🇰🇷 韩国 (South Korea) 07
   - 🇰🇷 韩国 (South Korea) 08
+  - 🇰🇷 韩国 (South Korea) 09
+  - 🇰🇷 韩国 (South Korea) 10
 rules:
 - MATCH,PROXIES
