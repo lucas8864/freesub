@@ -18,17 +18,30 @@ proxies:
   servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 02
-  server: 201.58.176.19
+  server: 2.27.122.255
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  servername: lesson9.schoolpizorbz.xyz
+    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
+    short-id: d52d3ecf49447c2a
+  servername: sun9-37.userapi.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03
+  server: 2.26.89.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: b8bc7065-dc18-4a1a-a376-e7385012cce9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA
+    short-id: 7ad73ab960ab7556
+  servername: assets-ms-38.ecom-ai-solutions.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -37,6 +50,7 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
+  - 🇫🇮 芬兰 (Finland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +58,6 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
+  - 🇫🇮 芬兰 (Finland) 03
 rules:
 - MATCH,PROXIES
