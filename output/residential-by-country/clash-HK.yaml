@@ -5,20 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
-  server: ibsdsf.df6h451rh.xin
+  server: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
   port: 443
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
+  type: hysteria2
+  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+  sni: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  server: 0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 460749c2-bcef-11ee-89fc-f23c913c8d2b
+  sni: 0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
   password: 0324fbc29561
   sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -27,6 +43,8 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -34,5 +52,7 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
 rules:
 - MATCH,PROXIES

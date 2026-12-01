@@ -20,8 +20,44 @@
       "security": "auto"
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇰🇷 韩国 (South Korea) 03",
+      "server": "146.56.112.110",
+      "server_port": 8888,
+      "uuid": "e7c302f3-90d6-42dd-9d7d-94a3683a3707",
+      "security": "auto"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 04",
+      "server": "218.237.185.234",
+      "server_port": 4652,
+      "method": "aes-256-cfb",
+      "password": "qwerREWQ@@"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 05",
+      "server": "211.178.105.134",
+      "server_port": 6123,
+      "method": "aes-256-cfb",
+      "password": "qwerREWQ@@"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇷 韩国 (South Korea) 06",
+      "server": "132.226.226.189",
+      "server_port": 50160,
+      "password": "1671a252e2a97dc2bda4e515475931da",
+      "tls": {
+        "enabled": true,
+        "server_name": "132.226.226.189",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇷 韩国 (South Korea) 07",
       "server": "193.122.106.29",
       "server_port": 20000,
       "password": "C0DD7bgChaltqnh/T2az6ijM",
@@ -37,7 +73,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 04",
+      "tag": "🇰🇷 韩国 (South Korea) 08",
       "server": "152.70.237.123",
       "server_port": 2053,
       "password": "maintell",
@@ -48,58 +84,40 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 05",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/cctv13.m3u8"
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 06",
-      "server": "132.226.226.189",
-      "server_port": 50160,
-      "password": "1671a252e2a97dc2bda4e515475931da",
-      "tls": {
-        "enabled": true,
-        "server_name": "132.226.226.189",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 07",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 08",
+      "tag": "🇰🇷 韩国 (South Korea) 09",
       "server": "152.67.200.82",
       "server_port": 50160,
       "password": "3d7634af8cb2c6cb4bac1c0efad8b43d",
       "tls": {
         "enabled": true,
-        "server_name": "css.rbxcdn.com",
+        "server_name": "www.bing.com",
         "insecure": true
       }
     },
     {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 10",
+      "server": "151.245.106.49",
+      "server_port": 2053,
+      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
+          "short_id": "c78cf8492031bfb0"
+        }
+      }
+    },
+    {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 09",
+      "tag": "🇰🇷 韩国 (South Korea) 11",
       "server": "152.69.231.175",
       "server_port": 50160,
       "password": "1beb216e3f60aea9555dae60d219a5ca",
@@ -111,13 +129,42 @@
     },
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 10",
-      "server": "43.164.191.170",
+      "tag": "🇰🇷 韩国 (South Korea) 12",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 13",
+      "server": "162.159.135.234",
       "server_port": 443,
-      "uuid": "db906786-8c49-4b17-9182-cea680ef954d",
+      "uuid": "0e0582c8-4a9a-48eb-b877-b463a6ec38f1",
       "tls": {
         "enabled": true,
-        "server_name": "krd.80782636.xyz",
+        "server_name": "realistic-artist-settled-ladder.trycloudflare.com",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vl-0e0582c8",
+        "headers": {
+          "Host": "realistic-artist-settled-ladder.trycloudflare.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 14",
+      "server": "140.245.78.119",
+      "server_port": 8443,
+      "uuid": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "senflarelink-node-4ov84o.pages.dev",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -126,15 +173,15 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/kw7x2mq9",
+        "path": "/flow=",
         "headers": {
-          "Host": "krd.80782636.xyz"
+          "Host": "senflarelink-node-4ov84o.pages.dev"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 11",
+      "tag": "🇰🇷 韩国 (South Korea) 15",
       "server": "43.155.208.90",
       "server_port": 443,
       "uuid": "21096a6d-88df-49c7-8882-d09e73b4da95",
@@ -168,7 +215,11 @@
         "🇰🇷 韩国 (South Korea) 08",
         "🇰🇷 韩国 (South Korea) 09",
         "🇰🇷 韩国 (South Korea) 10",
-        "🇰🇷 韩国 (South Korea) 11"
+        "🇰🇷 韩国 (South Korea) 11",
+        "🇰🇷 韩国 (South Korea) 12",
+        "🇰🇷 韩国 (South Korea) 13",
+        "🇰🇷 韩国 (South Korea) 14",
+        "🇰🇷 韩国 (South Korea) 15"
       ]
     },
     {
@@ -185,7 +236,11 @@
         "🇰🇷 韩国 (South Korea) 08",
         "🇰🇷 韩国 (South Korea) 09",
         "🇰🇷 韩国 (South Korea) 10",
-        "🇰🇷 韩国 (South Korea) 11"
+        "🇰🇷 韩国 (South Korea) 11",
+        "🇰🇷 韩国 (South Korea) 12",
+        "🇰🇷 韩国 (South Korea) 13",
+        "🇰🇷 韩国 (South Korea) 14",
+        "🇰🇷 韩国 (South Korea) 15"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

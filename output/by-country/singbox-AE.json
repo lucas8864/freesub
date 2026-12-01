@@ -22,12 +22,52 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 03",
-      "server": "uae.unixzone.us",
+      "server": "2.27.244.54",
+      "server_port": 443,
+      "uuid": "0bd8c571-79e9-413a-8d82-e59ee8654834",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl4.mediacorp.fyi",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 04",
+      "server": "84.235.244.108",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
       "transport": {
         "type": "ws",
-        "path": "/"
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 05",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
       }
     },
     {
@@ -37,7 +77,9 @@
         "auto",
         "🇦🇪 阿联酋 (UAE) 01",
         "🇦🇪 阿联酋 (UAE) 02",
-        "🇦🇪 阿联酋 (UAE) 03"
+        "🇦🇪 阿联酋 (UAE) 03",
+        "🇦🇪 阿联酋 (UAE) 04",
+        "🇦🇪 阿联酋 (UAE) 05"
       ]
     },
     {
@@ -46,7 +88,9 @@
       "outbounds": [
         "🇦🇪 阿联酋 (UAE) 01",
         "🇦🇪 阿联酋 (UAE) 02",
-        "🇦🇪 阿联酋 (UAE) 03"
+        "🇦🇪 阿联酋 (UAE) 03",
+        "🇦🇪 阿联酋 (UAE) 04",
+        "🇦🇪 阿联酋 (UAE) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -14,22 +14,104 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 02",
-      "server": "46.29.255.123",
-      "server_port": 59539,
-      "uuid": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
+      "server": "201.4.100.9",
+      "server_port": 443,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare-dns.com",
+        "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ",
-          "short_id": ""
+          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
+          "short_id": "29ec2393169cc890"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03",
+      "server": "185.126.67.30",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "de4.omgcloud.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 04",
+      "server": "45.145.56.191",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 05",
+      "server": "193.41.86.1",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "193.41.86.1",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 06",
+      "server": "leviko-de5219.shopingggg.ir",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "de.omgcloud.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
@@ -38,7 +120,11 @@
       "outbounds": [
         "auto",
         "🇸🇨 塞舌尔 (Seychelles) 01",
-        "🇸🇨 塞舌尔 (Seychelles) 02"
+        "🇸🇨 塞舌尔 (Seychelles) 02",
+        "🇸🇨 塞舌尔 (Seychelles) 03",
+        "🇸🇨 塞舌尔 (Seychelles) 04",
+        "🇸🇨 塞舌尔 (Seychelles) 05",
+        "🇸🇨 塞舌尔 (Seychelles) 06"
       ]
     },
     {
@@ -46,7 +132,11 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 塞舌尔 (Seychelles) 01",
-        "🇸🇨 塞舌尔 (Seychelles) 02"
+        "🇸🇨 塞舌尔 (Seychelles) 02",
+        "🇸🇨 塞舌尔 (Seychelles) 03",
+        "🇸🇨 塞舌尔 (Seychelles) 04",
+        "🇸🇨 塞舌尔 (Seychelles) 05",
+        "🇸🇨 塞舌尔 (Seychelles) 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

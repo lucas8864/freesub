@@ -4,20 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽)",
-      "server": "ibsdsf.df6h451rh.xin",
+      "server": "7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com",
       "server_port": 443,
-      "password": "2902c46c8493",
+      "password": "20f87b02-0eaa-11eb-8684-f23c913c8d2b",
       "tls": {
         "enabled": true,
-        "server_name": "docs.microsoft.com",
+        "server_name": "7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+      "server": "0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com",
+      "server_port": 443,
+      "password": "460749c2-bcef-11ee-89fc-f23c913c8d2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com",
         "insecure": true
       }
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽)",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -28,12 +40,26 @@
       }
     },
     {
+      "type": "anytls",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
+      "server": "ibsdsf.df6h451rh.xin",
+      "server_port": 443,
+      "password": "2902c46c8493",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇭🇰 中国香港 (Hong Kong) 01 (家宽)",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽)"
       ]
     },
     {
@@ -41,7 +67,9 @@
       "tag": "auto",
       "outbounds": [
         "🇭🇰 中国香港 (Hong Kong) 01 (家宽)",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

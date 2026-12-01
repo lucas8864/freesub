@@ -13,17 +13,28 @@ proxies:
   tls: true
   servername: kuruish.org
   skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇦🇺 澳大利亚 (Australia) 02
+  server: 15.135.59.216
+  port: 443
+  udp: true
+  type: hysteria2
+  password: elysia-hy2-d2d1618c91fa
+  sni: bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇦🇺 澳大利亚 (Australia) 01
+  - 🇦🇺 澳大利亚 (Australia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇦🇺 澳大利亚 (Australia) 01
+  - 🇦🇺 澳大利亚 (Australia) 02
 rules:
 - MATCH,PROXIES

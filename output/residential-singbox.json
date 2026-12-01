@@ -4,20 +4,79 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
-      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 01 (移动家宽)",
+      "server": "8.209.80.17",
       "server_port": 443,
-      "password": "0324fbc29561",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 02 (家宽)",
+      "server": "211.233.33.228",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "qpowi_vip_tunnel_2026_secure"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽)",
+      "server": "7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com",
+      "server_port": 443,
+      "password": "20f87b02-0eaa-11eb-8684-f23c913c8d2b",
       "tls": {
         "enabled": true,
-        "server_name": "px.ads.linkedin.com",
+        "server_name": "7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com",
         "insecure": true
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
+      "server": "0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com",
+      "server_port": 443,
+      "password": "460749c2-bcef-11ee-89fc-f23c913c8d2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 (移动家宽)",
+      "server": "188.132.174.62",
+      "server_port": 42238,
+      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "transport": {
+        "type": "ws",
+        "path": "/websocket"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 06 (移动家宽)",
+      "server": "130.94.95.126",
+      "server_port": 443,
+      "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
+      "tls": {
+        "enabled": true,
+        "server_name": "navi.bankrate.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
+          "short_id": "2da72ce6"
+        }
+      }
+    },
+    {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽)",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽)",
       "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -29,19 +88,7 @@
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽)",
-      "server": "ibsdsf.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 (家宽)",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -53,10 +100,10 @@
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽)",
-      "server": "a54ge.df6h451rh.xin",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 09 (家宽)",
+      "server": "ibsdsf.df6h451rh.xin",
       "server_port": 443,
-      "password": "0324fbc29561",
+      "password": "2902c46c8493",
       "tls": {
         "enabled": true,
         "server_name": "docs.microsoft.com",
@@ -64,36 +111,73 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 06 (移动家宽)",
-      "server": "47.254.128.109",
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 10 (家宽)",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "px.ads.linkedin.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 11 (家宽)",
+      "server": "188.114.97.1",
+      "server_port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "tls": {
+        "enabled": true,
+        "server_name": "orc.a56.me",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cdnws",
+        "headers": {
+          "Host": "orc.a56.me"
+        }
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽)",
+        "🇩🇪 德国 (Germany) 01 (移动家宽)",
+        "🇰🇷 韩国 (South Korea) 02 (家宽)",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽)",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽)",
-        "🇩🇪 德国 (Germany) 06 (移动家宽)"
+        "🇹🇷 土耳其 (Turkey) 05 (移动家宽)",
+        "🇮🇩 印尼 (Indonesia) 06 (移动家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 07 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 08 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 09 (家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 10 (家宽)",
+        "🇹🇭 泰国 (Thailand) 11 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽)",
+        "🇩🇪 德国 (Germany) 01 (移动家宽)",
+        "🇰🇷 韩国 (South Korea) 02 (家宽)",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽)",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽)",
-        "🇩🇪 德国 (Germany) 06 (移动家宽)"
+        "🇹🇷 土耳其 (Turkey) 05 (移动家宽)",
+        "🇮🇩 印尼 (Indonesia) 06 (移动家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 07 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 08 (家宽)",
+        "🇭🇰 中国香港 (Hong Kong) 09 (家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 10 (家宽)",
+        "🇹🇭 泰国 (Thailand) 11 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

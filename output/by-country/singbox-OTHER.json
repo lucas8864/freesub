@@ -5,22 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 01",
-      "server": "104.233.251.221",
+      "tag": "🌐 其他地区 (Other) 01",
+      "server": "8.47.69.0",
       "server_port": 443,
-      "uuid": "aceaa0fe-1328-408a-9ad9-b37b7ff8cb4e",
-      "flow": "xtls-rprx-vision",
+      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
       "tls": {
         "enabled": true,
-        "server_name": "www.17173.com",
+        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4",
-          "short_id": "8bf0455972fa9141"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vl-53580685",
+        "headers": {
+          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
         }
       }
     },
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 马来西亚 (Malaysia) 01"
+        "🌐 其他地区 (Other) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 马来西亚 (Malaysia) 01"
+        "🌐 其他地区 (Other) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
