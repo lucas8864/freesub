@@ -12,19 +12,32 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02
-  server: 144.31.179.240
-  port: 2053
+  server: 138.199.55.246
+  port: 52014
   udp: true
   type: vless
-  uuid: 87438aed-8cb5-4542-95e3-42b0d7fbb8ef
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-  servername: www.samsung.com
-  client-fingerprint: chrome
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: edge
 - name: 🇸🇪 瑞典 (Sweden) 03
+  server: 62.93.166.168
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 04
   server: 62.93.166.184
   port: 1270
   udp: true
@@ -35,17 +48,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 04
-  server: 5.178.109.174
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
 - name: 🇸🇪 瑞典 (Sweden) 05
   server: 138.124.86.230
   port: 48115
@@ -55,87 +57,10 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 06
-  server: 138.199.55.230
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 07
-  server: 201.58.187.107
-  port: 8228
-  udp: true
-  type: trojan
-  password: pHLdtRnEC5stYZvt9GqMyMYx215AskPW
-  sni: sw100.marshonet.store
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: trgrpc
-- name: 🇸🇪 瑞典 (Sweden) 08
-  server: my-site-7bmmxp6n.gcorecdn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b7feb952-09d2-4b69-a658-9936b05c126c
-  tls: true
-  servername: my-site-7bmmxp6n.gcorecdn.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /mohmd7
-    headers:
-      Host: my-site-7bmmxp6n.gcorecdn.com
-- name: 🇸🇪 瑞典 (Sweden) 09
-  server: 82.202.139.118
-  port: 443
-  udp: true
-  type: vless
-  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  servername: fi2.stich.my
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 10
-  server: 201.24.122.43
-  port: 443
-  udp: true
-  type: vless
-  uuid: d67f39d6-0838-029a-b945-bbae3335e332
-  tls: true
-  servername: gr.convexia.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇸🇪 瑞典 (Sweden) 11
-  server: ProxyIP.SE.CMLiussss.net
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -146,12 +71,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 03
   - 🇸🇪 瑞典 (Sweden) 04
   - 🇸🇪 瑞典 (Sweden) 05
-  - 🇸🇪 瑞典 (Sweden) 06
-  - 🇸🇪 瑞典 (Sweden) 07
-  - 🇸🇪 瑞典 (Sweden) 08
-  - 🇸🇪 瑞典 (Sweden) 09
-  - 🇸🇪 瑞典 (Sweden) 10
-  - 🇸🇪 瑞典 (Sweden) 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -162,11 +81,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 03
   - 🇸🇪 瑞典 (Sweden) 04
   - 🇸🇪 瑞典 (Sweden) 05
-  - 🇸🇪 瑞典 (Sweden) 06
-  - 🇸🇪 瑞典 (Sweden) 07
-  - 🇸🇪 瑞典 (Sweden) 08
-  - 🇸🇪 瑞典 (Sweden) 09
-  - 🇸🇪 瑞典 (Sweden) 10
-  - 🇸🇪 瑞典 (Sweden) 11
 rules:
 - MATCH,PROXIES

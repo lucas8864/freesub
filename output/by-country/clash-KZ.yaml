@@ -13,36 +13,20 @@ proxies:
   tls: true
   servername: 3h-kazakhstan1.09vpn.com
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
-  server: 45.8.98.88
-  port: 443
-  udp: true
-  type: vless
-  uuid: 403eb770-0355-4406-be4a-4f73ffc83b71
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc
-    short-id: e76f536369f582ce
-  servername: stats.vk-portal.net
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
 rules:
 - MATCH,PROXIES

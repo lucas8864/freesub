@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇹 立陶宛 (Lithuania) 01
+  server: 8e6bb6t.lt4.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho
+    short-id: 9c145a27121cb35b
+  servername: 8e6bb6t.lt4.h1clayd.click
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇹 立陶宛 (Lithuania) 01
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇹 立陶宛 (Lithuania) 01
+rules:
+- MATCH,PROXIES

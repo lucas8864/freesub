@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 01 (家宽)",
-      "server": "188.114.97.1",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 01",
+      "server": "8e6bb6t.lt4.h1clayd.click",
       "server_port": 443,
-      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "uuid": "cc7e05d4-33de-4fc5-862b-391484e5ae28",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "orc.a56.me",
-        "insecure": false,
+        "server_name": "8e6bb6t.lt4.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdnws",
-        "headers": {
-          "Host": "orc.a56.me"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho",
+          "short_id": "9c145a27121cb35b"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 (家宽)"
+        "🇱🇹 立陶宛 (Lithuania) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 (家宽)"
+        "🇱🇹 立陶宛 (Lithuania) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

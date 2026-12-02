@@ -13,6 +13,13 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 02
+  server: 211.178.105.134
+  port: 6123
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
+- name: 🇰🇷 韩国 (South Korea) 03
   server: 129.154.61.196
   port: 800
   udp: true
@@ -20,29 +27,7 @@ proxies:
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   alterId: 0
   cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 03
-  server: 146.56.112.110
-  port: 8888
-  udp: true
-  type: vmess
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-  alterId: 0
-  cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 04
-  server: 218.237.185.234
-  port: 4652
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: 🇰🇷 韩国 (South Korea) 05
-  server: 211.178.105.134
-  port: 6123
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: 🇰🇷 韩国 (South Korea) 06
   server: 132.226.226.189
   port: 50160
   udp: true
@@ -50,33 +35,23 @@ proxies:
   password: 1671a252e2a97dc2bda4e515475931da
   sni: 132.226.226.189
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07
-  server: 193.122.106.29
-  port: 20000
-  udp: true
-  type: hysteria2
-  password: C0DD7bgChaltqnh/T2az6ijM
-  sni: hy2-kr.whuiy.xyz
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: C0DD7bgChaltqnh/T2az6ijM
-- name: 🇰🇷 韩国 (South Korea) 08
+- name: 🇰🇷 韩国 (South Korea) 05
   server: 152.70.237.123
   port: 2053
   udp: true
   type: hysteria2
   password: maintell
-  sni: bing.com
+  sni: 152.70.237.123
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 09
+- name: 🇰🇷 韩国 (South Korea) 06
   server: 152.67.200.82
   port: 50160
   udp: true
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: www.bing.com
+  sni: t.me
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 10
+- name: 🇰🇷 韩国 (South Korea) 07
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -88,15 +63,7 @@ proxies:
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 11
-  server: 152.69.231.175
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 152.69.231.175
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 12
+- name: 🇰🇷 韩国 (South Korea) 08
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -105,48 +72,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷 韩国 (South Korea) 13
-  server: 162.159.135.234
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0e0582c8-4a9a-48eb-b877-b463a6ec38f1
-  tls: true
-  servername: realistic-artist-settled-ladder.trycloudflare.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vl-0e0582c8
-    headers:
-      Host: realistic-artist-settled-ladder.trycloudflare.com
-- name: 🇰🇷 韩国 (South Korea) 14
-  server: 140.245.78.119
-  port: 8443
-  udp: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  tls: true
-  servername: senflarelink-node-4ov84o.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-- name: 🇰🇷 韩国 (South Korea) 15
-  server: 43.155.208.90
-  port: 443
-  udp: true
-  type: vless
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
-  servername: w.fugui.us
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -160,13 +85,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 06
   - 🇰🇷 韩国 (South Korea) 07
   - 🇰🇷 韩国 (South Korea) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇰🇷 韩国 (South Korea) 10
-  - 🇰🇷 韩国 (South Korea) 11
-  - 🇰🇷 韩国 (South Korea) 12
-  - 🇰🇷 韩国 (South Korea) 13
-  - 🇰🇷 韩国 (South Korea) 14
-  - 🇰🇷 韩国 (South Korea) 15
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -180,12 +98,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 06
   - 🇰🇷 韩国 (South Korea) 07
   - 🇰🇷 韩国 (South Korea) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇰🇷 韩国 (South Korea) 10
-  - 🇰🇷 韩国 (South Korea) 11
-  - 🇰🇷 韩国 (South Korea) 12
-  - 🇰🇷 韩国 (South Korea) 13
-  - 🇰🇷 韩国 (South Korea) 14
-  - 🇰🇷 韩国 (South Korea) 15
 rules:
 - MATCH,PROXIES

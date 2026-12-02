@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01",
-      "server": "8.47.69.0",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 01",
+      "server": "45.92.143.2",
       "server_port": 443,
-      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
-        "insecure": false,
+        "server_name": "f309e0t.fi24.h1clayd.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl-53580685",
-        "headers": {
-          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU",
+          "short_id": "6fddab1e1e358290"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01"
+        "🇨🇾 塞浦路斯 (Cyprus) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01"
+        "🇨🇾 塞浦路斯 (Cyprus) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

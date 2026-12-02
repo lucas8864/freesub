@@ -4,31 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇦🇺 澳大利亚 (Australia) 01",
-      "server": "82.117.225.12",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "server": "15.135.210.138",
+      "server_port": 8080,
+      "uuid": "7afb37ac-f83f-40f6-bd78-b22ec23b1b88",
+      "security": "auto"
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇦🇺 澳大利亚 (Australia) 02",
-      "server": "15.135.59.216",
+      "server": "109.123.227.30",
       "server_port": 443,
-      "password": "elysia-hy2-d2d1618c91fa",
+      "uuid": "a2fe6247-e0af-33e4-ffc8-32102454c573",
       "tls": {
         "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
+        "server_name": "xray-e2vfrajc-workspace-obdg27.cloady.io",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/a1d5764573bf8925",
+        "headers": {
+          "Host": "xray-e2vfrajc-workspace-obdg27.cloady.io"
+        }
       }
     },
     {

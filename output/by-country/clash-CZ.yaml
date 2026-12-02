@@ -5,14 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01
-  server: leviko-nl0341.shopingggg.ir
+  server: 153.76.190.31
   port: 2083
   udp: true
   type: vless
-  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
+  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
   tls: true
   servername: speedtestmark.com
   skip-cert-verify: false
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /vless-ws
