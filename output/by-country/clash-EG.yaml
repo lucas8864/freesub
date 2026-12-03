@@ -4,23 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇾 白俄罗斯 (Belarus) 01
-  server: 178.172.227.124
-  port: 10443
+- name: 🇪🇬 埃及 (Egypt) 01
+  server: 38.54.59.102
+  port: 443
   udp: true
-  type: vless
-  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇾 白俄罗斯 (Belarus) 01
+  - 🇪🇬 埃及 (Egypt) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇾 白俄罗斯 (Belarus) 01
+  - 🇪🇬 埃及 (Egypt) 01
 rules:
 - MATCH,PROXIES

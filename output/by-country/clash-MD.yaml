@@ -4,30 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 立陶宛 (Lithuania) 01
-  server: 8e6bb6t.lt4.h1clayd.click
+- name: 🇲🇩 摩尔多瓦 (Moldova) 01
+  server: 194.110.247.29
   port: 443
   udp: true
   type: vless
-  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
-  flow: xtls-rprx-vision
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
   tls: true
   reality-opts:
-    public-key: fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho
-    short-id: 9c145a27121cb35b
-  servername: 8e6bb6t.lt4.h1clayd.click
+    public-key: vpiV7ukvAQVCWcc5GDc9nhn0H1xedFeKmMXFEDChJiY
+    short-id: 0d7fa202
+  servername: www.aviasales.com
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 立陶宛 (Lithuania) 01
+  - 🇲🇩 摩尔多瓦 (Moldova) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 立陶宛 (Lithuania) 01
+  - 🇲🇩 摩尔多瓦 (Moldova) 01
 rules:
 - MATCH,PROXIES
