@@ -13,37 +13,44 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 02
-  server: 146.56.112.110
-  port: 8888
+  server: 132.145.80.230
+  port: 80
   udp: true
   type: vmess
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   alterId: 0
   cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
 - name: 🇰🇷 韩国 (South Korea) 03
-  server: 152.70.237.123
-  port: 2053
-  udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.comsocks5://152.70.237.238:3128
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 04
   server: 132.226.226.189
   port: 50160
   udp: true
   type: hysteria2
   password: 1671a252e2a97dc2bda4e515475931da
-  sni: 'off'
+  sni: www.bing.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 05
+- name: 🇰🇷 韩国 (South Korea) 04
   server: 152.67.200.82
   port: 50160
   udp: true
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: www.bing.com
+  sni: 'off'
   skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 05
+  server: 151.245.106.49
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 06
   server: 152.69.226.63
   port: 25555
@@ -56,30 +63,12 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 07
-  server: 151.245.106.49
-  port: 2053
+  server: 49.254.204.133
+  port: 1774
   udp: true
-  type: vless
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  tls: true
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: c78cf8492031bfb0
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 08
-  server: 8.220.198.29
-  port: 443
-  udp: true
-  type: vless
-  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
-    short-id: ad9e6079
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-cfb
+  password: 1234!@#$
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,7 +81,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05
   - 🇰🇷 韩国 (South Korea) 06
   - 🇰🇷 韩国 (South Korea) 07
-  - 🇰🇷 韩国 (South Korea) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,6 +93,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05
   - 🇰🇷 韩国 (South Korea) 06
   - 🇰🇷 韩国 (South Korea) 07
-  - 🇰🇷 韩国 (South Korea) 08
 rules:
 - MATCH,PROXIES

@@ -5,104 +5,70 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01
-  server: 149.22.87.204
-  port: 443
+  server: 8.211.129.80
+  port: 5555
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 02
-  server: 149.22.87.241
-  port: 443
+  server: 103.106.228.33
+  port: 17938
   udp: true
   type: ss
   cipher: aes-128-gcm
-  password: shadowsocks
+  password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
 - name: 🇯🇵 日本 (Japan) 03
-  server: 8.216.17.52
+  server: 8.209.196.11
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 04
-  server: 8.216.17.19
+  server: 8.216.9.154
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 05
-  server: 8.216.18.167
+  server: 8.216.9.41
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 06
-  server: 8.216.9.15
+  server: 47.91.2.13
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 07
-  server: 8.216.9.42
+  server: 47.74.18.249
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 08
-  server: 47.91.29.60
+  server: 47.74.49.154
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 09
-  server: 8.209.249.205
-  port: 5555
+  server: 3ldu9p6-g01.jp04-1d-vm0.entry.fr0528.art
+  port: 444
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
+  alterId: 1
+  cipher: auto
 - name: 🇯🇵 日本 (Japan) 10
-  server: 8.216.18.189
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 11
-  server: 8.216.9.142
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 12
-  server: 8.216.8.176
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 13
-  server: 104.105.136.111
-  port: 1081
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: JGDTowVz1zQjcA3II5u6mA
-- name: 🇯🇵 日本 (Japan) 14
-  server: 149.22.87.240
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇯🇵 日本 (Japan) 15
   server: 168.110.63.247
   port: 8081
   udp: true
@@ -113,49 +79,7 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 16
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 17
-  server: 161.33.20.255
-  port: 8880
-  udp: true
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 18
-  server: 129.225.181.46
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: oracle_hy2_pass_2026
-  sni: 129.225.181.46
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 19
-  server: 168.138.43.75
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-- name: 🇯🇵 日本 (Japan) 20
+- name: 🇯🇵 日本 (Japan) 11
   server: 158.101.151.157
   port: 443
   udp: true
@@ -167,23 +91,83 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 21
-  server: 8wgwtvh-g03.jp05-h6-vm0.entry.fr0528.art
-  port: 46484
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 12
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 13
+  server: 209.33.171.73
+  port: 443
+  udp: true
+  type: hysteria2
+  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
+  sni: counterorder.newbuzideas.org
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 14
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 15
+  server: 161.33.20.255
+  port: 8880
   udp: true
   type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  alterId: 1
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
   cipher: auto
-- name: 🇯🇵 日本 (Japan) 22
-  server: 8.216.14.14
-  port: 5555
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- name: 🇯🇵 日本 (Japan) 16
+  server: 45.76.100.165
+  port: 443
+  udp: true
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 17
+  server: 84.247.155.196
+  port: 443
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 23
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 18
+  server: 172.105.197.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 19
   server: 139.162.91.137
   port: 443
   udp: true
@@ -200,86 +184,75 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 20
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 21
+  server: jpk.wentibuxiaobuda.xyz
+  port: 9443
+  udp: true
+  type: trojan
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 22
+  server: www.visa.com.hk
+  port: 443
+  udp: true
+  type: vless
+  uuid: fbef0181-7398-41da-9862-98344df04ad4
+  tls: true
+  servername: jp-osa.862400.xyz
+  skip-cert-verify: false
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /announcement
+    headers:
+      Host: jp-osa.862400.xyz
+- name: 🇯🇵 日本 (Japan) 23
+  server: 3wdoup6-g01.jp02-e3-vm0.entry.fr0528.art
+  port: 11773
+  udp: true
+  type: vmess
+  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
+  alterId: 1
+  cipher: auto
 - name: 🇯🇵 日本 (Japan) 24
-  server: 139.162.91.247
-  port: 443
+  server: 129.225.181.46
+  port: 8443
   udp: true
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  tls: true
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  sni: 129.225.181.46
+  skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 25
-  server: 139.162.91.182
-  port: 443
-  udp: true
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 26
-  server: 84.247.155.196
+  server: 168.138.43.75
   port: 80
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 27
-  server: vlqwhbh-g03.jp04-1d-vm0.entry.fr0528.art
-  port: 446
-  udp: true
   type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  alterId: 1
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
   cipher: auto
-- name: 🇯🇵 日本 (Japan) 28
-  server: zr2fteh-g03.jp06-jz-vm0.entry.fr0528.art
-  port: 28785
-  udp: true
-  type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  alterId: 1
-  cipher: auto
-  tls: true
-  servername: zr2fteh-g03.jp06-jz-vm0.entry.fr0528.art
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 29
-  server: jpa.123069.xyz
-  port: 53758
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇯🇵 日本 (Japan) 30
-  server: jp.075661.xyz
-  port: 46935
-  udp: true
-  type: vless
-  uuid: 7a87d516-058e-495a-bc09-e527178639b4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
-    short-id: e582410c5e3ccd68
-  servername: yahoo.com
-  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
 proxy-groups:
 - name: PROXIES
   type: select
@@ -310,11 +283,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 23
   - 🇯🇵 日本 (Japan) 24
   - 🇯🇵 日本 (Japan) 25
-  - 🇯🇵 日本 (Japan) 26
-  - 🇯🇵 日本 (Japan) 27
-  - 🇯🇵 日本 (Japan) 28
-  - 🇯🇵 日本 (Japan) 29
-  - 🇯🇵 日本 (Japan) 30
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -345,10 +313,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 23
   - 🇯🇵 日本 (Japan) 24
   - 🇯🇵 日本 (Japan) 25
-  - 🇯🇵 日本 (Japan) 26
-  - 🇯🇵 日本 (Japan) 27
-  - 🇯🇵 日本 (Japan) 28
-  - 🇯🇵 日本 (Japan) 29
-  - 🇯🇵 日本 (Japan) 30
 rules:
 - MATCH,PROXIES
