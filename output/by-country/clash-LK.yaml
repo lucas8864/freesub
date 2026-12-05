@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 斯里兰卡 (Sri Lanka) 01
-  server: 170.114.46.6
+  server: 104.18.32.47
   port: 8080
   udp: true
   type: vless
@@ -15,17 +15,30 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 02
+  server: Support.zoom.us
+  port: 80
+  udp: true
+  type: vless
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: LK-FREE.crazyhearthacker.store
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇱🇰 斯里兰卡 (Sri Lanka) 01
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇱🇰 斯里兰卡 (Sri Lanka) 01
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 02
 rules:
 - MATCH,PROXIES

@@ -4,72 +4,55 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽)
-  server: 12.217.32.106
-  port: 443
-  udp: true
-  type: trojan
-  password: 5DBEA857D0AAD6AF2D056DC38500E67E
-  sni: a7x2a06a22.boredgamings.xyz
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
   server: 203.198.86.142
   port: 443
   udp: true
   type: hysteria2
-  password: 3be8cba8-b721-11ec-8b04-f23c91cfbbc9
-  sni: 9d4994ed-tpneo0-twuk0i-1hzyr.nw4.hyhuawei.com
+  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
+  sni: 72755f9b-tpneo0-tsdg75-tlhh.nw4.hyhuawei.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
-  server: 119.236.249.180
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
-  sni: afff177b-tpneo0-tqgocx-1plv4.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
-  server: rtifgjdr.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  server: ibsdsf.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇹🇭 泰国 (Thailand) 05 (家宽)
-  server: 188.114.97.1
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽)
+  server: a54ge.df6h451rh.xin
   port: 443
   udp: true
-  type: vless
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
-  tls: true
-  servername: orc.a56.me
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cdnws
-    headers:
-      Host: orc.a56.me
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
-  - 🇹🇭 泰国 (Thailand) 05 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
-  - 🇹🇭 泰国 (Thailand) 05 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
 rules:
 - MATCH,PROXIES

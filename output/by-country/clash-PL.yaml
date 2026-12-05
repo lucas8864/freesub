@@ -5,82 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 191.217.253.12
+  server: d6ae3ft.pl4.nodegate.club
   port: 443
   udp: true
   type: vless
-  uuid: 6dd17e9f-5b7c-466d-a53a-7c30f5dc8338
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  servername: 191.217.253.12
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 02
-  server: 45.194.66.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 03
-  server: 91.211.27.231
-  port: 42848
-  udp: true
-  type: hysteria2
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  sni: 91.211.27.231
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 04
-  server: 82.118.22.161
-  port: 443
-  udp: true
-  type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
+    public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
+    short-id: 187fa174c9540a27
+  servername: d6ae3ft.pl4.nodegate.club
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05
-  server: 144.31.171.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01
-  - 🇵🇱 波兰 (Poland) 02
-  - 🇵🇱 波兰 (Poland) 03
-  - 🇵🇱 波兰 (Poland) 04
-  - 🇵🇱 波兰 (Poland) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇱 波兰 (Poland) 01
-  - 🇵🇱 波兰 (Poland) 02
-  - 🇵🇱 波兰 (Poland) 03
-  - 🇵🇱 波兰 (Poland) 04
-  - 🇵🇱 波兰 (Poland) 05
 rules:
 - MATCH,PROXIES

@@ -22,7 +22,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -34,25 +34,43 @@
     {
       "type": "vless",
       "tag": "🇪🇸 西班牙 (Spain) 03",
-      "server": "196.242.3.9",
-      "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "server": "179.255.176.26",
+      "server_port": 20113,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "3eee18g.es7.h1clayd.click",
+        "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
-          "public_key": "ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM",
-          "short_id": "bcdf2f17d7371e1c"
+          "public_key": "zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY",
+          "short_id": "fcfff30694e4a94b"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "014330a0bc49"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 04",
+      "server": "46.28.71.247",
+      "server_port": 443,
+      "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
+          "short_id": "0dfc23fe80778c00"
+        }
       }
     },
     {
@@ -62,7 +80,8 @@
         "auto",
         "🇪🇸 西班牙 (Spain) 01",
         "🇪🇸 西班牙 (Spain) 02",
-        "🇪🇸 西班牙 (Spain) 03"
+        "🇪🇸 西班牙 (Spain) 03",
+        "🇪🇸 西班牙 (Spain) 04"
       ]
     },
     {
@@ -71,7 +90,8 @@
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01",
         "🇪🇸 西班牙 (Spain) 02",
-        "🇪🇸 西班牙 (Spain) 03"
+        "🇪🇸 西班牙 (Spain) 03",
+        "🇪🇸 西班牙 (Spain) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

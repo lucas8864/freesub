@@ -4,20 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01",
-      "server": "103.115.109.49",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01",
       "server": "156.245.236.104",
       "server_port": 59317,
       "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
@@ -28,14 +16,68 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03",
-      "server": "vpn-tw-002.fastervpn.world",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02",
+      "server": "103.115.109.49",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "vpn-tw-002.fastervpn.world\\u0026insecure=1\\u0026allowinsecure=1",
+        "server_name": "https%253a",
         "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03",
+      "server": "103.246.219.152",
+      "server_port": 443,
+      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
+          "short_id": "5524f861c3b5d537"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04",
+      "server": "160.187.100.109",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "160.187.100.109",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05",
+      "server": "202.160.76.247",
+      "server_port": 51121,
+      "uuid": "027b3aee-845e-4885-a213-f4b3dedf2635",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg",
+          "short_id": "8a27f139"
+        }
       }
     },
     {
@@ -45,7 +87,9 @@
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01",
         "🇹🇼 中国台湾 (Taiwan) 02",
-        "🇹🇼 中国台湾 (Taiwan) 03"
+        "🇹🇼 中国台湾 (Taiwan) 03",
+        "🇹🇼 中国台湾 (Taiwan) 04",
+        "🇹🇼 中国台湾 (Taiwan) 05"
       ]
     },
     {
@@ -54,7 +98,9 @@
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01",
         "🇹🇼 中国台湾 (Taiwan) 02",
-        "🇹🇼 中国台湾 (Taiwan) 03"
+        "🇹🇼 中国台湾 (Taiwan) 03",
+        "🇹🇼 中国台湾 (Taiwan) 04",
+        "🇹🇼 中国台湾 (Taiwan) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

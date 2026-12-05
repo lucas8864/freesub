@@ -11,11 +11,12 @@ proxies:
   type: vless
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - name: 🇬🇧 英国 (United Kingdom) 02
-  server: 104.194.145.26
-  port: 35546
+  server: 185.176.206.9
+  port: 19999
   udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 03
   server: 38.114.120.221
   port: 19999
@@ -24,45 +25,20 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 04
-  server: 185.176.206.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 05
   server: 142.202.51.22
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 06
+- name: 🇬🇧 英国 (United Kingdom) 05
   server: 66.163.117.245
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 (United Kingdom) 07
-  server: 141.98.101.179
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧 英国 (United Kingdom) 08
-  server: 142.202.51.42
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 09
+- name: 🇬🇧 英国 (United Kingdom) 06
   server: 149.7.16.228
   port: 1270
   udp: true
@@ -73,15 +49,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 10
-  server: 128.254.186.190
-  port: 13337
-  udp: true
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 11
+- name: 🇬🇧 英国 (United Kingdom) 07
   server: 195.72.166.251
   port: 443
   udp: true
@@ -94,7 +62,43 @@ proxies:
     short-id: 25349b36802f
   servername: www.lloydsbankinggroup.com
   client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 12
+- name: 🇬🇧 英国 (United Kingdom) 08
+  server: 128.254.186.113
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 09
+  server: pol.appict.vip
+  port: 3443
+  udp: true
+  type: vless
+  uuid: 6b9e1acd-643a-446a-be0b-a59f85d8e9dc
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI
+    short-id: 79967aaf8d65ffbf
+  servername: pol.appict.vip
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 10
+  server: chatgpt.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  tls: true
+  servername: sinavm2.soft10.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
+- name: 🇬🇧 英国 (United Kingdom) 11
   server: 46.250.250.149
   port: 2053
   udp: true
@@ -105,8 +109,8 @@ proxies:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
     short-id: 1ae3e2a180b2e0f8
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 13
+  client-fingerprint: edge
+- name: 🇬🇧 英国 (United Kingdom) 12
   server: 82.202.177.182
   port: 443
   udp: true
@@ -117,7 +121,14 @@ proxies:
   reality-opts:
     public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
   servername: smart-api02.burevestnik.io
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 13
+  server: 94.156.250.148
+  port: 7001
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
 - name: 🇬🇧 英国 (United Kingdom) 14
   server: 46.250.240.80
   port: 2053
@@ -129,14 +140,41 @@ proxies:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
     short-id: 3611e663b53177f2
   servername: www.cloudflare.com
-  client-fingerprint: edge
+  client-fingerprint: safari
 - name: 🇬🇧 英国 (United Kingdom) 15
-  server: 141.98.101.181
+  server: 194.147.173.117
   port: 443
   udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  type: vless
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  tls: true
+  servername: uk1.connectsuite.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- name: 🇬🇧 英国 (United Kingdom) 16
+  server: 104.194.145.26
+  port: 35546
+  udp: true
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇬🇧 英国 (United Kingdom) 17
+  server: 83.147.18.3
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
+    short-id: fd8cf7e1173f0edb
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -157,6 +195,8 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 13
   - 🇬🇧 英国 (United Kingdom) 14
   - 🇬🇧 英国 (United Kingdom) 15
+  - 🇬🇧 英国 (United Kingdom) 16
+  - 🇬🇧 英国 (United Kingdom) 17
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -177,5 +217,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 13
   - 🇬🇧 英国 (United Kingdom) 14
   - 🇬🇧 英国 (United Kingdom) 15
+  - 🇬🇧 英国 (United Kingdom) 16
+  - 🇬🇧 英国 (United Kingdom) 17
 rules:
 - MATCH,PROXIES
