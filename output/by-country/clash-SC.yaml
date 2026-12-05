@@ -5,6 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01
+  server: 201.4.100.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: 29ec2393169cc890
+  servername: betmenvpn.store
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 02
+  server: 45.145.56.87
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
+  tls: true
+  servername: de.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 03
   server: 45.145.56.45
   port: 443
   udp: true
@@ -17,7 +43,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 02
+- name: 🇸🇨 塞舌尔 (Seychelles) 04
   server: 45.145.56.134
   port: 443
   udp: true
@@ -26,22 +52,23 @@ proxies:
   tls: true
   servername: de5.omgcloud.ru
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 03
-  server: 1cdc5at.es4.nodegate.club
-  port: 443
+- name: 🇸🇨 塞舌尔 (Seychelles) 05
+  server: 196.196.149.13
+  port: 25661
   udp: true
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA
-    short-id: d0507e0658fdb450
-  servername: 1cdc5at.es4.nodegate.club
-  client-fingerprint: chrome
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
+  servername: drive-spain.peregrine-sub.net
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -50,6 +77,8 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01
   - 🇸🇨 塞舌尔 (Seychelles) 02
   - 🇸🇨 塞舌尔 (Seychelles) 03
+  - 🇸🇨 塞舌尔 (Seychelles) 04
+  - 🇸🇨 塞舌尔 (Seychelles) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,5 +87,7 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01
   - 🇸🇨 塞舌尔 (Seychelles) 02
   - 🇸🇨 塞舌尔 (Seychelles) 03
+  - 🇸🇨 塞舌尔 (Seychelles) 04
+  - 🇸🇨 塞舌尔 (Seychelles) 05
 rules:
 - MATCH,PROXIES
