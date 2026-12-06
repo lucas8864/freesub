@@ -16,6 +16,27 @@ proxies:
     headers:
       Host: 45.144.234.157
 - name: 🇫🇮 芬兰 (Finland) 02
+  server: 138.124.241.81
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  sni: media.embrofree.org
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 03
+  server: storage-finland.peregrine-sub.net
+  port: 25353
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
+    short-id: 664b92f5168dd1b4
+  servername: storage-finland.peregrine-sub.net
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04
   server: 77.83.247.149
   port: 443
   udp: true
@@ -27,15 +48,15 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03
-  server: 48.102.142.245
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05
+  server: 177.202.65.183
   port: 443
   udp: true
   type: hysteria2
   password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: fi-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
+  sni: fi.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,6 +65,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
   - 🇫🇮 芬兰 (Finland) 03
+  - 🇫🇮 芬兰 (Finland) 04
+  - 🇫🇮 芬兰 (Finland) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,5 +75,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
   - 🇫🇮 芬兰 (Finland) 03
+  - 🇫🇮 芬兰 (Finland) 04
+  - 🇫🇮 芬兰 (Finland) 05
 rules:
 - MATCH,PROXIES

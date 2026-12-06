@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 01",
-      "server": "151.241.19.29",
+      "server": "151.241.19.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02",
-      "server": "151.241.19.36",
+      "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,26 +22,50 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 03",
-      "server": "93.77.191.33",
-      "server_port": 8560,
-      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "server": "217.60.147.54",
+      "server_port": 443,
+      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
+        "server_name": "217.60.147.54",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM",
-          "short_id": "d8fb7d63"
+          "fingerprint": "edge"
         }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 04",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇪 阿联酋 (UAE) 05",
+      "server": "89.125.151.127",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "2RXtncRmxOCPnNJvr9E2Ko"
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 06",
       "server": "84.235.244.108",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
@@ -54,26 +78,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05",
-      "server": "93.77.191.33",
-      "server_port": 8559,
-      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apache.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q",
-          "short_id": "56744993"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -82,7 +86,8 @@
         "🇦🇪 阿联酋 (UAE) 02",
         "🇦🇪 阿联酋 (UAE) 03",
         "🇦🇪 阿联酋 (UAE) 04",
-        "🇦🇪 阿联酋 (UAE) 05"
+        "🇦🇪 阿联酋 (UAE) 05",
+        "🇦🇪 阿联酋 (UAE) 06"
       ]
     },
     {
@@ -93,7 +98,8 @@
         "🇦🇪 阿联酋 (UAE) 02",
         "🇦🇪 阿联酋 (UAE) 03",
         "🇦🇪 阿联酋 (UAE) 04",
-        "🇦🇪 阿联酋 (UAE) 05"
+        "🇦🇪 阿联酋 (UAE) 05",
+        "🇦🇪 阿联酋 (UAE) 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

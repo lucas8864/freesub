@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01
-  server: 13.124.183.182
+  server: 3.36.122.11
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇰🇷 韩国 (South Korea) 02
-  server: 3.36.122.11
+  server: 13.124.183.182
   port: 443
   udp: true
   type: ss
@@ -24,34 +24,25 @@ proxies:
   udp: true
   type: hysteria2
   password: maintell
-  sni: bing.comsocks5://152.70.237.238:3128
+  sni: bing.com
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 04
-  server: 27.102.129.91
-  port: 443
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 05
+  server: 152.69.226.63
+  port: 25555
   udp: true
   type: vless
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: 0a8811f9c2090394
-  servername: erp.earsheen.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 05
-  server: 132.145.80.230
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   network: ws
   ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: kr02.a0a.xyz
+    path: /
 - name: 🇰🇷 韩国 (South Korea) 06
   server: 151.245.106.49
   port: 2053
@@ -63,44 +54,14 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇰🇷 韩国 (South Korea) 07
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 (South Korea) 08
-  server: 132.226.226.189
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 09
-  server: se1.kr.fastline0927.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: eae565feb749662c
-  servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 10
+- name: 🇰🇷 韩国 (South Korea) 07
   server: 152.67.200.82
   port: 50160
   udp: true
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: 152-67-200-82.liao.kdns.fr
+  sni: vk.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -114,9 +75,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05
   - 🇰🇷 韩国 (South Korea) 06
   - 🇰🇷 韩国 (South Korea) 07
-  - 🇰🇷 韩国 (South Korea) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇰🇷 韩国 (South Korea) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -129,8 +87,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05
   - 🇰🇷 韩国 (South Korea) 06
   - 🇰🇷 韩国 (South Korea) 07
-  - 🇰🇷 韩国 (South Korea) 08
-  - 🇰🇷 韩国 (South Korea) 09
-  - 🇰🇷 韩国 (South Korea) 10
 rules:
 - MATCH,PROXIES
