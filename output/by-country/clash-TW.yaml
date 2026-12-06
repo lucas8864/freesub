@@ -5,35 +5,64 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01
-  server: 103.246.219.152
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 02
   server: 103.115.109.49
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
+  sni: https%25253a
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 02
+  server: 103.246.219.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
+    short-id: dd15c2dcc096ae67
+  servername: www.apple.com
+  client-fingerprint: firefox
 - name: 🇹🇼 中国台湾 (Taiwan) 03
+  server: 103.246.219.152
+  port: 443
+  udp: true
+  type: hysteria2
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  sni: sky1.tw.fastline0927.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 04
+  server: xw600.tw.fastinterbf.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: APvw2anQUzbMc2SW8xa4dlyC
+  sni: xw600.tw.fastinterbf.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 05
+  server: xw1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
+    short-id: dabd7ab0701e8e66
+  servername: www.hdtou.com
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 06
   server: vpn-tw-002.fastervpn.world
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
+  sni: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 04
+- name: 🇹🇼 中国台湾 (Taiwan) 07
   server: 156.245.236.104
   port: 59317
   udp: true
@@ -51,6 +80,9 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02
   - 🇹🇼 中国台湾 (Taiwan) 03
   - 🇹🇼 中国台湾 (Taiwan) 04
+  - 🇹🇼 中国台湾 (Taiwan) 05
+  - 🇹🇼 中国台湾 (Taiwan) 06
+  - 🇹🇼 中国台湾 (Taiwan) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +92,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02
   - 🇹🇼 中国台湾 (Taiwan) 03
   - 🇹🇼 中国台湾 (Taiwan) 04
+  - 🇹🇼 中国台湾 (Taiwan) 05
+  - 🇹🇼 中国台湾 (Taiwan) 06
+  - 🇹🇼 中国台湾 (Taiwan) 07
 rules:
 - MATCH,PROXIES

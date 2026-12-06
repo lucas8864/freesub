@@ -5,23 +5,50 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01
-  server: 47.254.200.156
+  server: 156.59.62.115
   port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
+  type: hysteria2
+  password: N1_cT1DWTo8QV5q0GckpOynd
+  sni: my.zen.fastline0927.com
+  skip-cert-verify: true
+- name: 🇲🇾 马来西亚 (Malaysia) 02
+  server: 172.234.89.153
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
+- name: 🇲🇾 马来西亚 (Malaysia) 03
+  server: 62.171.141.237
+  port: 2053
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇲🇾 马来西亚 (Malaysia) 01
+  - 🇲🇾 马来西亚 (Malaysia) 02
+  - 🇲🇾 马来西亚 (Malaysia) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇲🇾 马来西亚 (Malaysia) 01
+  - 🇲🇾 马来西亚 (Malaysia) 02
+  - 🇲🇾 马来西亚 (Malaysia) 03
 rules:
 - MATCH,PROXIES

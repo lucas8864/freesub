@@ -19,28 +19,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03
-  server: 217.60.147.54
-  port: 443
+  server: 93.77.191.33
+  port: 8560
   udp: true
   type: vless
-  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
   tls: true
-  servername: 217.60.147.54
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
+  reality-opts:
+    public-key: NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM
+    short-id: d8fb7d63
+  servername: www.asus.com
+  client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 04
-  server: 95.174.68.188
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇦🇪 阿联酋 (UAE) 05
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -51,6 +41,18 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 05
+  server: 93.77.191.33
+  port: 8559
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  reality-opts:
+    public-key: Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q
+    short-id: '56744993'
+  servername: www.apache.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

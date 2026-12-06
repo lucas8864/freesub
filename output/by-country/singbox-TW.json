@@ -4,11 +4,23 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01",
-      "server": "103.246.219.152",
+      "server": "103.115.109.49",
       "server_port": 443,
-      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%25253a",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02",
+      "server": "103.246.219.153",
+      "server_port": 443,
+      "uuid": "fcfa5730-09b4-4d98-bb4b-86cbe9d73d48",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -19,38 +31,71 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
-          "short_id": "5524f861c3b5d537"
+          "public_key": "WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8",
+          "short_id": "dd15c2dcc096ae67"
         }
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02",
-      "server": "103.115.109.49",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03",
+      "server": "103.246.219.152",
       "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "password": "YlijfGmWucFyK7CWFSvhzNw9",
       "tls": {
         "enabled": true,
-        "server_name": "t.me",
-        "insecure": true
+        "server_name": "sky1.tw.fastline0927.com",
+        "insecure": false
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03",
-      "server": "vpn-tw-002.fastervpn.world",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04",
+      "server": "xw600.tw.fastinterbf.com",
       "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "password": "APvw2anQUzbMc2SW8xa4dlyC",
       "tls": {
         "enabled": true,
-        "server_name": "t.me",
+        "server_name": "xw600.tw.fastinterbf.com",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05",
+      "server": "xw1.tw.fastline0927.com",
+      "server_port": 443,
+      "uuid": "9770c2ad-b14d-4830-87fd-6032331fdab9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hdtou.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY",
+          "short_id": "dabd7ab0701e8e66"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06",
+      "server": "vpn-tw-002.fastervpn.world",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-tw-002.fastervpn.world",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07",
       "server": "156.245.236.104",
       "server_port": 59317,
       "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
@@ -67,7 +112,10 @@
         "🇹🇼 中国台湾 (Taiwan) 01",
         "🇹🇼 中国台湾 (Taiwan) 02",
         "🇹🇼 中国台湾 (Taiwan) 03",
-        "🇹🇼 中国台湾 (Taiwan) 04"
+        "🇹🇼 中国台湾 (Taiwan) 04",
+        "🇹🇼 中国台湾 (Taiwan) 05",
+        "🇹🇼 中国台湾 (Taiwan) 06",
+        "🇹🇼 中国台湾 (Taiwan) 07"
       ]
     },
     {
@@ -77,7 +125,10 @@
         "🇹🇼 中国台湾 (Taiwan) 01",
         "🇹🇼 中国台湾 (Taiwan) 02",
         "🇹🇼 中国台湾 (Taiwan) 03",
-        "🇹🇼 中国台湾 (Taiwan) 04"
+        "🇹🇼 中国台湾 (Taiwan) 04",
+        "🇹🇼 中国台湾 (Taiwan) 05",
+        "🇹🇼 中国台湾 (Taiwan) 06",
+        "🇹🇼 中国台湾 (Taiwan) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

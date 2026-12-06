@@ -5,41 +5,55 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01
-  server: 54.39.96.233
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: gpw3chbi1bquce0s
-- name: 🇨🇦 加拿大 (Canada) 02
   server: 192.99.151.230
   port: 8388
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
+- name: 🇨🇦 加拿大 (Canada) 02
+  server: 184.107.106.77
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
 - name: 🇨🇦 加拿大 (Canada) 03
-  server: 134.195.198.163
-  port: 443
+  server: 184.107.106.78
+  port: 8388
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
+  cipher: aes-256-gcm
+  password: itzvpn@321
 - name: 🇨🇦 加拿大 (Canada) 04
-  server: 137.184.174.93
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇨🇦 加拿大 (Canada) 05
   server: 51.222.136.236
   port: 8882
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
+- name: 🇨🇦 加拿大 (Canada) 05
+  server: 134.195.198.163
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
 - name: 🇨🇦 加拿大 (Canada) 06
+  server: 51.222.141.125
+  port: 445
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: 🇨🇦 加拿大 (Canada) 07
+  server: 137.184.174.93
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇨🇦 加拿大 (Canada) 08
   server: 66.70.179.198
   port: 2053
   udp: true
@@ -51,14 +65,14 @@ proxies:
     short-id: d9706edfd06bbdd1
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 07
-  server: 184.107.106.77
-  port: 8388
+- name: 🇨🇦 加拿大 (Canada) 09
+  server: 51.79.64.198
+  port: 8119
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇨🇦 加拿大 (Canada) 08
+  password: cdBIDV42DCwnfIN
+- name: 🇨🇦 加拿大 (Canada) 10
   server: 148.113.196.75
   port: 8443
   udp: true
@@ -70,33 +84,13 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇨🇦 加拿大 (Canada) 09
-  server: 23.162.200.198
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇨🇦 加拿大 (Canada) 10
-  server: 51.79.64.198
-  port: 8119
+- name: 🇨🇦 加拿大 (Canada) 11
+  server: 51.222.12.127
+  port: 445
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-- name: 🇨🇦 加拿大 (Canada) 11
-  server: 103.106.229.177
-  port: 21002
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: d9a6b52e98121db2
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  password: zDNVedRFPQexG9v
 - name: 🇨🇦 加拿大 (Canada) 12
   server: 103.106.229.177
   port: 21001
@@ -108,20 +102,8 @@ proxies:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: a51c3ccb2320024a
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇨🇦 加拿大 (Canada) 13
-  server: 103.106.229.177
-  port: 21003
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: f3602a3a1cf928b7
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 14
   server: 103.106.229.177
   port: 21004
   udp: true
@@ -133,7 +115,54 @@ proxies:
     short-id: 4e0418d648f86141
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 14
+  server: 103.106.229.177
+  port: 21002
+  udp: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: d9a6b52e98121db2
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - name: 🇨🇦 加拿大 (Canada) 15
+  server: 103.106.229.177
+  port: 21003
+  udp: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: f3602a3a1cf928b7
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 16
+  server: 23.162.200.198
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 17
+  server: im.lovehk.xyz
+  port: 443
+  udp: true
+  type: anytls
+  password: 186f91b5-400a-40aa-9c47-d811865a358c
+  sni: im.lovehk.xyz
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 18
+  server: 212.193.6.205
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qXOkXQ1RuWoCcruQEaeJ9u
+- name: 🇨🇦 加拿大 (Canada) 19
   server: 134.195.196.211
   port: 18000
   udp: true
@@ -161,6 +190,10 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 13
   - 🇨🇦 加拿大 (Canada) 14
   - 🇨🇦 加拿大 (Canada) 15
+  - 🇨🇦 加拿大 (Canada) 16
+  - 🇨🇦 加拿大 (Canada) 17
+  - 🇨🇦 加拿大 (Canada) 18
+  - 🇨🇦 加拿大 (Canada) 19
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -181,5 +214,9 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 13
   - 🇨🇦 加拿大 (Canada) 14
   - 🇨🇦 加拿大 (Canada) 15
+  - 🇨🇦 加拿大 (Canada) 16
+  - 🇨🇦 加拿大 (Canada) 17
+  - 🇨🇦 加拿大 (Canada) 18
+  - 🇨🇦 加拿大 (Canada) 19
 rules:
 - MATCH,PROXIES

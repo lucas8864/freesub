@@ -6,27 +6,14 @@
     {
       "type": "vless",
       "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 01",
-      "server": "104.20.5.134",
+      "server": "104.26.13.31",
       "server_port": 8080,
       "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
       "transport": {
         "type": "ws",
+        "path": "/",
         "headers": {
           "Host": "free.nadun.store"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 02",
-      "server": "support.zoom.us",
-      "server_port": 80,
-      "uuid": "674a9b19-5c04-4041-a453-135d41eb8aae",
-      "transport": {
-        "type": "ws",
-        "path": "/@Mr_crazy_Heart_Hacker",
-        "headers": {
-          "Host": "lk-free.crazyhearthacker.store"
         }
       }
     },
@@ -35,16 +22,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 01",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 02"
+        "🇱🇰 斯里兰卡 (Sri Lanka) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇰 斯里兰卡 (Sri Lanka) 01",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 02"
+        "🇱🇰 斯里兰卡 (Sri Lanka) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
