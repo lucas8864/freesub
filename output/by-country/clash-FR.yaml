@@ -5,26 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01
-  server: 167.17.64.22
+  server: 198.244.202.215
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 02
-  server: 38.109.228.110
+  server: 198.244.201.129
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 03
-  server: 167.17.64.27
-  port: 19999
+  server: 23.162.152.245
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
 - name: 🇫🇷 法国 (France) 04
   server: 167.17.64.175
   port: 19999
@@ -33,53 +33,151 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 05
-  server: 23.162.152.22
+  server: 167.17.64.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 06
-  server: 172.99.189.142
+  server: 167.17.64.22
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 07
-  server: 79.137.99.183
+  server: 23.162.152.22
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 08
-  server: 23.162.152.245
-  port: 443
+  server: 38.109.228.110
+  port: 19999
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 09
-  server: 138.124.70.41
-  port: 14430
+  server: 172.99.189.142
+  port: 19999
   udp: true
-  type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 10
   server: 13.36.234.11
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 13.36.234.11
+  sni: 'off'
   skip-cert-verify: true
 - name: 🇫🇷 法国 (France) 11
+  server: 46.105.222.156
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 12
+  server: 91.134.35.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 13
+  server: 62.210.91.2
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: ''
+- name: 🇫🇷 法国 (France) 14
+  server: 9.247.23.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 15
+  server: 46.105.222.155
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 16
+  server: 62.210.7.139
+  port: 60111
+  udp: true
+  type: hysteria2
+  password: github.com/Alvin9999-newpac/fanqiang
+  sni: 62.210.7.139
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 17
+  server: 46.105.222.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 18
+  server: 167.17.64.42
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 19
+  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 20
   server: 62.210.91.10
   port: 23576
   udp: true
@@ -92,41 +190,7 @@ proxies:
     short-id: '01'
   servername: fuck.rkn
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 12
-  server: 62.210.7.139
-  port: 60111
-  udp: true
-  type: hysteria2
-  password: github.com/Alvin9999-newpac/fanqiang
-  sni: …
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 13
-  server: 167.17.64.176
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: ios
-- name: 🇫🇷 法国 (France) 14
-  server: 62.210.91.2
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 15
+- name: 🇫🇷 法国 (France) 21
   server: 172.99.189.133
   port: 52014
   udp: true
@@ -139,8 +203,132 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 16
-  server: 167.17.64.42
+- name: 🇫🇷 法国 (France) 22
+  server: 172.99.189.239
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 23
+  server: edge.bookmai.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: edge
+- name: 🇫🇷 法国 (France) 24
+  server: 46.105.222.157
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 25
+  server: fr.pipewer.com
+  port: 8443
+  udp: true
+  type: trojan
+  password: 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV
+  sni: fr.pipewer.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 26
+  server: 212.16.92.154
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 27
+  server: fr3.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 28
+  server: 152.228.162.19
+  port: 80
+  udp: true
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇫🇷 法国 (France) 29
+  server: 159.194.246.98
+  port: 2083
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 30
+  server: 159.194.246.98
+  port: 8443
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 31
+  server: ov-france1.09vpn.com
+  port: 80
+  udp: true
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 32
+  server: 161.97.160.224
+  port: 443
+  udp: true
+  type: vless
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+  servername: passport.yandex.ru
+  client-fingerprint: ''
+- name: 🇫🇷 法国 (France) 33
+  server: 77.216.138.73
+  port: 2083
+  udp: true
+  type: trojan
+  password: 7b3109586b86483e3cfbe7acf298df37
+  sni: v.bitfabric.cam
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 34
+  server: 167.17.64.176
   port: 52014
   udp: true
   type: vless
@@ -152,8 +340,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇫🇷 法国 (France) 17
-  server: 9.247.23.243
+- name: 🇫🇷 法国 (France) 35
+  server: nl-ams-ovh-02.kolhoz.fuck-rkn.xyz
   port: 443
   udp: true
   type: vless
@@ -164,120 +352,32 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: crops-video.download
   client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 18
-  server: 37.235.217.201
+- name: 🇫🇷 法国 (France) 36
+  server: 145.223.68.58
   port: 443
   udp: true
   type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 19
-  server: 172.99.189.239
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 20
-  server: 212.16.92.154
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: ''
-- name: 🇫🇷 法国 (France) 21
-  server: 91.134.35.72
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 22
-  server: 198.244.201.129
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 23
-  server: 77.216.138.73
-  port: 2083
-  udp: true
-  type: trojan
-  password: 7b3109586b86483e3cfbe7acf298df37
-  sni: v.bitfabric.cam
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 24
-  server: data.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: data.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇫🇷 法国 (France) 25
-  server: ov-france1.09vpn.com
-  port: 80
-  udp: true
-  type: vless
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 26
-  server: fr.pipewer.com
-  port: 8443
-  udp: true
-  type: trojan
-  password: 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV
-  sni: fr.pipewer.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 27
-  server: 172.67.160.81
-  port: 443
-  udp: true
-  type: vless
-  uuid: cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2
-  tls: true
-  servername: net-v.bitfabric.cam
-  skip-cert-verify: false
+    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
+    short-id: a44ff7d2e80213c2
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /c97ad0fae176
-    headers:
-      Host: net-v.bitfabric.cam
-- name: 🇫🇷 法国 (France) 28
-  server: 198.244.202.215
-  port: 19999
+- name: 🇫🇷 法国 (France) 37
+  server: 177.202.118.69
+  port: 3356
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: f4068b0c-ce37-4de2-9652-9e6dd86a5d49
+  tls: true
+  servername: fr1-v6k.wcloud.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
@@ -311,6 +411,15 @@ proxy-groups:
   - 🇫🇷 法国 (France) 26
   - 🇫🇷 法国 (France) 27
   - 🇫🇷 法国 (France) 28
+  - 🇫🇷 法国 (France) 29
+  - 🇫🇷 法国 (France) 30
+  - 🇫🇷 法国 (France) 31
+  - 🇫🇷 法国 (France) 32
+  - 🇫🇷 法国 (France) 33
+  - 🇫🇷 法国 (France) 34
+  - 🇫🇷 法国 (France) 35
+  - 🇫🇷 法国 (France) 36
+  - 🇫🇷 法国 (France) 37
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -344,5 +453,14 @@ proxy-groups:
   - 🇫🇷 法国 (France) 26
   - 🇫🇷 法国 (France) 27
   - 🇫🇷 法国 (France) 28
+  - 🇫🇷 法国 (France) 29
+  - 🇫🇷 法国 (France) 30
+  - 🇫🇷 法国 (France) 31
+  - 🇫🇷 法国 (France) 32
+  - 🇫🇷 法国 (France) 33
+  - 🇫🇷 法国 (France) 34
+  - 🇫🇷 法国 (France) 35
+  - 🇫🇷 法国 (France) 36
+  - 🇫🇷 法国 (France) 37
 rules:
 - MATCH,PROXIES

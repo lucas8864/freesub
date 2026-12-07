@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01
-  server: 196.196.149.13
-  port: 25661
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
-    short-id: 515609a16c7e755d
-  servername: drive-spain.peregrine-sub.net
-  client-fingerprint: chrome
-- name: 🇸🇨 塞舌尔 (Seychelles) 02
   server: 45.145.56.45
   port: 443
   udp: true
@@ -30,20 +17,20 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 03
-  server: 179.255.176.26
-  port: 20129
+- name: 🇸🇨 塞舌尔 (Seychelles) 02
+  server: 196.196.149.13
+  port: 25661
   udp: true
   type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8
-    short-id: 0c68c075fb4afb06
-  servername: betmenvpn.store
-  client-fingerprint: ios
-- name: 🇸🇨 塞舌尔 (Seychelles) 04
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
+  servername: drive-spain.peregrine-sub.net
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 03
   server: 1cdc5at.es4.nodegate.club
   port: 443
   udp: true
@@ -55,7 +42,7 @@ proxies:
     public-key: R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA
     short-id: d0507e0658fdb450
   servername: 1cdc5at.es4.nodegate.club
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,7 +51,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01
   - 🇸🇨 塞舌尔 (Seychelles) 02
   - 🇸🇨 塞舌尔 (Seychelles) 03
-  - 🇸🇨 塞舌尔 (Seychelles) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,6 +59,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01
   - 🇸🇨 塞舌尔 (Seychelles) 02
   - 🇸🇨 塞舌尔 (Seychelles) 03
-  - 🇸🇨 塞舌尔 (Seychelles) 04
 rules:
 - MATCH,PROXIES
