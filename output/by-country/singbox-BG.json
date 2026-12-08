@@ -6,27 +6,6 @@
     {
       "type": "vless",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01",
-      "server": "170.168.43.28",
-      "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "betmenvpn.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
-          "short_id": "c8ac2d3510a3907b"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 02",
       "server": "195.123.226.21",
       "server_port": 443,
       "uuid": "6589c320-db68-43cd-a273-b46299bab355",
@@ -47,42 +26,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 03",
-      "server": "assets2.plumstatic.com",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02",
+      "server": "170.168.43.28",
       "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "assets2.plumstatic.com",
-        "insecure": false,
+        "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04",
-      "server": "mirror.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "mirror.plumstatic.com",
-        "insecure": false,
-        "utls": {
+        },
+        "reality": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
+          "short_id": "c8ac2d3510a3907b"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
       }
     },
     {
@@ -91,9 +51,7 @@
       "outbounds": [
         "auto",
         "🇧🇬 保加利亚 (Bulgaria) 01",
-        "🇧🇬 保加利亚 (Bulgaria) 02",
-        "🇧🇬 保加利亚 (Bulgaria) 03",
-        "🇧🇬 保加利亚 (Bulgaria) 04"
+        "🇧🇬 保加利亚 (Bulgaria) 02"
       ]
     },
     {
@@ -101,9 +59,7 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇬 保加利亚 (Bulgaria) 01",
-        "🇧🇬 保加利亚 (Bulgaria) 02",
-        "🇧🇬 保加利亚 (Bulgaria) 03",
-        "🇧🇬 保加利亚 (Bulgaria) 04"
+        "🇧🇬 保加利亚 (Bulgaria) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

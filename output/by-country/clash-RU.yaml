@@ -5,18 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 187.55.160.228
+  server: 187.55.172.172
   port: 443
   udp: true
   type: vless
-  uuid: 8dfe0fdd-dceb-40f4-84ad-8bd700f35a52
+  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  flow: xtls-rprx-vision
   tls: true
-  servername: dune-vale.cdn.cachefleet.com
+  servername: news.cityguide.site
   skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: yjeyys0xs3d98qcd
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02
   server: 130.49.189.158
   port: 43558
@@ -30,8 +28,8 @@ proxies:
   udp: true
   type: hysteria2
   password: 41edb44c8e
-  sni: srv-17e124
-  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

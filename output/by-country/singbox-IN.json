@@ -6,7 +6,18 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01",
-      "server": "178.212.35.198",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "transport": {
+        "type": "ws",
+        "path": "/vless"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 02",
+      "server": "in.smrtai.top",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -14,7 +25,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -25,7 +36,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02",
+      "tag": "🇮🇳 印度 (India) 03",
       "server": "194.61.31.126",
       "server_port": 2053,
       "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
@@ -34,7 +45,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -45,87 +56,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 03",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇮🇳 印度 (India) 04",
-      "server": "40.80.94.58",
+      "server": "xray-ikmqcro3-rapid-river-6.cloady.io",
       "server_port": 443,
-      "uuid": "6b08d5f8-26dc-4188-9367-08383530a4a2",
+      "uuid": "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b",
       "tls": {
         "enabled": true,
-        "server_name": "wallweb-fae2.shipzo.tech",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "wallweb-fae2.shipzo.tech"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 05",
-      "server": "img2.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "img2.plumstatic.com",
+        "server_name": "xray-ikmqcro3-rapid-river-6.cloady.io",
         "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 06",
-      "server": "xray-dmr3b3hy-calm-maple-7.cloady.io",
-      "server_port": 443,
-      "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
-      "tls": {
-        "enabled": true,
-        "server_name": "xray-dmr3b3hy-calm-maple-7.cloady.io",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/0175469f14317d82"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 07",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
+        "path": "/c54a815e676d9acc"
       }
     },
     {
@@ -136,10 +78,7 @@
         "🇮🇳 印度 (India) 01",
         "🇮🇳 印度 (India) 02",
         "🇮🇳 印度 (India) 03",
-        "🇮🇳 印度 (India) 04",
-        "🇮🇳 印度 (India) 05",
-        "🇮🇳 印度 (India) 06",
-        "🇮🇳 印度 (India) 07"
+        "🇮🇳 印度 (India) 04"
       ]
     },
     {
@@ -149,10 +88,7 @@
         "🇮🇳 印度 (India) 01",
         "🇮🇳 印度 (India) 02",
         "🇮🇳 印度 (India) 03",
-        "🇮🇳 印度 (India) 04",
-        "🇮🇳 印度 (India) 05",
-        "🇮🇳 印度 (India) 06",
-        "🇮🇳 印度 (India) 07"
+        "🇮🇳 印度 (India) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

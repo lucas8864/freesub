@@ -6,24 +6,21 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01",
-      "server": "187.55.160.228",
+      "server": "187.55.172.172",
       "server_port": 443,
-      "uuid": "8dfe0fdd-dceb-40f4-84ad-8bd700f35a52",
+      "uuid": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "dune-vale.cdn.cachefleet.com",
+        "server_name": "news.cityguide.site",
         "insecure": false,
         "alpn": [
-          "h2"
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "yjeyys0xs3d98qcd"
       }
     },
     {
@@ -42,8 +39,8 @@
       "password": "41edb44c8e",
       "tls": {
         "enabled": true,
-        "server_name": "srv-17e124",
-        "insecure": true
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": false
       }
     },
     {
