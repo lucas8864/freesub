@@ -5,27 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
+  server: 187.55.160.228
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8dfe0fdd-dceb-40f4-84ad-8bd700f35a52
+  tls: true
+  servername: dune-vale.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: yjeyys0xs3d98qcd
+- name: 🇷🇺 俄罗斯 (Russia) 02
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 (Russia) 02
+- name: 🇷🇺 俄罗斯 (Russia) 03
   server: 103.88.243.142
   port: 11592
   udp: true
   type: hysteria2
   password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 03
-  server: 159.194.246.98
-  port: 2097
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
+  sni: srv-17e124
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
