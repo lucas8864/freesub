@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01
-  server: 104.16.62.25
+  server: 216.24.57.1
   port: 2095
   udp: true
   type: vless
@@ -16,6 +16,17 @@ proxies:
     headers:
       Host: xn--alspeedtest.net.onlinewebsite24.ir
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02
+  server: 196.198.111.198
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+  client-fingerprint: edge
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03
   server: 2.27.243.120
   port: 443
   udp: true
@@ -30,17 +41,6 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03
-  server: 196.198.111.198
-  port: 8443
-  udp: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select

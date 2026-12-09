@@ -5,27 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01
-  server: 13.124.183.182
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 02
   server: 3.36.122.11
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 03
-  server: 203.236.144.48
-  port: 8388
+- name: 🇰🇷 韩国 (South Korea) 02
+  server: 13.124.183.182
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: NekoClaudeKorean2026!
-- name: 🇰🇷 韩国 (South Korea) 04
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 03
   server: 129.154.61.196
   port: 800
   udp: true
@@ -33,41 +26,23 @@ proxies:
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   alterId: 0
   cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 05
-  server: 49.254.204.133
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇰🇷 韩国 (South Korea) 06
-  server: 152.70.237.123
-  port: 2053
+- name: 🇰🇷 韩国 (South Korea) 04
+  server: 152-69-231-175.liao.kdns.fr
+  port: 50160
   udp: true
   type: hysteria2
-  password: maintell
-  sni: 152.70.237.123
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 127.0.0.1
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 08
+- name: 🇰🇷 韩国 (South Korea) 05
   server: 152.67.200.82
   port: 50160
   udp: true
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: t.me
+  sni: 152.67.200.82
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 09
+- name: 🇰🇷 韩国 (South Korea) 06
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -78,20 +53,34 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇰🇷 韩国 (South Korea) 10
-  server: 132.145.80.230
-  port: 80
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 07
+  server: 132.226.226.189
+  port: 50160
   udp: true
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 08
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 09
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   network: ws
   ws-opts:
-    path: /cctv13.m3u8
+    path: /
     headers:
-      Host: none
+      Host: 152.69.226.63
 proxy-groups:
 - name: PROXIES
   type: select
@@ -106,7 +95,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 07
   - 🇰🇷 韩国 (South Korea) 08
   - 🇰🇷 韩国 (South Korea) 09
-  - 🇰🇷 韩国 (South Korea) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -121,6 +109,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 07
   - 🇰🇷 韩国 (South Korea) 08
   - 🇰🇷 韩国 (South Korea) 09
-  - 🇰🇷 韩国 (South Korea) 10
 rules:
 - MATCH,PROXIES
