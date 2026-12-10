@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01",
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02",
       "server": "194.87.138.206",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -29,14 +41,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
