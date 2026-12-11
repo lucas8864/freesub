@@ -4,25 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽)
-  server: ddrr2.tube-cat.com
-  port: 25476
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
+  server: hkff.fzvip1.com
+  port: 27110
   udp: true
   type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.KR3.cat.bilibili.com
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  sni: www.biliimg.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
 rules:
 - MATCH,PROXIES

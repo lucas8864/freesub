@@ -4,40 +4,40 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
-  server: 84.75.64.207
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  server: 154.9.247.40
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 02 (家宽)
-  server: ddrr2.tube-cat.com
-  port: 25476
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  server: hkff.fzvip1.com
+  port: 27110
   udp: true
   type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.KR3.cat.bilibili.com
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  sni: www.biliimg.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
-  - 🇰🇷 韩国 (South Korea) 02 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
-  - 🇰🇷 韩国 (South Korea) 02 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
 rules:
 - MATCH,PROXIES

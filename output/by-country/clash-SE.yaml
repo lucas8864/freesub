@@ -12,6 +12,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02
+  server: 88.216.130.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
+  tls: true
+  reality-opts:
+    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
+    short-id: 1ffa7edc68cbee82
+  servername: store.shiftsforge.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: sync.v1.RelayService
+- name: 🇸🇪 瑞典 (Sweden) 03
   server: 88.216.130.52
   port: 443
   udp: true
@@ -26,57 +41,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: api.v1.StreamService
-- name: 🇸🇪 瑞典 (Sweden) 03
-  server: 88.216.130.35
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
-  tls: true
-  reality-opts:
-    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
-    short-id: 1ffa7edc68cbee82
-  servername: store.shiftsforge.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: sync.v1.RelayService
 - name: 🇸🇪 瑞典 (Sweden) 04
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 05
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 06
-  server: 138.199.55.230
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 07
   server: 62.93.166.168
   port: 52014
   udp: true
@@ -88,16 +53,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 08
-  server: 194.180.174.129
-  port: 8472
-  udp: true
-  type: hysteria2
-  password: ref633dCCNY_fb78e1c4:fb78e1c4-4d3d-4750-b73a-3c125511e1c8
-  sni: svoboda8.bystriynet.online
-  skip-cert-verify: true
-- name: 🇸🇪 瑞典 (Sweden) 09
+  client-fingerprint: random
+- name: 🇸🇪 瑞典 (Sweden) 05
   server: 138.199.55.246
   port: 52014
   udp: true
@@ -110,43 +67,55 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 10
-  server: 177.3.209.210
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a297506d-7144-40dd-95a8-8f36294ca7ba
-  sni: se.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 11
-  server: 212.2.36.103
-  port: 443
+- name: 🇸🇪 瑞典 (Sweden) 06
+  server: 62.93.166.155
+  port: 52014
   udp: true
   type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 12
-  server: 177.3.209.36
-  port: 443
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: safari
+- name: 🇸🇪 瑞典 (Sweden) 07
+  server: 138.199.55.230
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 08
+  server: 62.93.166.184
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 09
+  server: 138.124.86.230
+  port: 48115
   udp: true
   type: vless
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   tls: true
-  servername: se3.mmgse.dynv6.net
+  servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /ws-direct-se3
-    headers:
-      Host: se3.mmgse.dynv6.net
-- name: 🇸🇪 瑞典 (Sweden) 13
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇪 瑞典 (Sweden) 10
   server: 196.196.148.227
   port: 443
   udp: true
@@ -158,6 +127,19 @@ proxies:
     short-id: 5d790b096b251cd7
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 11
+  server: 136.148.213.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa6585db-b3fc-471b-9bff-3edbf7d24151
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -174,8 +156,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 09
   - 🇸🇪 瑞典 (Sweden) 10
   - 🇸🇪 瑞典 (Sweden) 11
-  - 🇸🇪 瑞典 (Sweden) 12
-  - 🇸🇪 瑞典 (Sweden) 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -192,7 +172,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 09
   - 🇸🇪 瑞典 (Sweden) 10
   - 🇸🇪 瑞典 (Sweden) 11
-  - 🇸🇪 瑞典 (Sweden) 12
-  - 🇸🇪 瑞典 (Sweden) 13
 rules:
 - MATCH,PROXIES
