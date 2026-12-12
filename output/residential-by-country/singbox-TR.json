@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽)",
-      "server": "hkff.fzvip1.com",
-      "server_port": 27110,
-      "password": "9ec9f3de-cb43-418e-9377-22e5e404c784",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽)",
+      "server": "206.1.96.242",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽)"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽)"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,12 +12,18 @@ proxies:
   cipher: aes-256-cfb
   password: 7heRqkPG3hg4UnRm
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 217.30.10.44
-  port: 9041
+  server: 144.31.171.20
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  type: vless
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
 - name: 🇵🇱 波兰 (Poland) 03
   server: 45.194.66.177
   port: 443
@@ -30,76 +36,64 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 04
-  server: 144.31.171.1
+  server: pl5.starmy.store
   port: 443
   udp: true
   type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
   tls: true
-  servername: pl2.omgcloud.ru
+  reality-opts:
+    public-key: qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8
+    short-id: 0f8671ebcdfb3d6b
+  servername: pl5.starmy.store
+  client-fingerprint: edge
+- name: 🇵🇱 波兰 (Poland) 05
+  server: d2dxtqtyqwwoxb.cloudfront.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  tls: true
+  servername: d2dxtqtyqwwoxb.cloudfront.net
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 05
-  server: 84.75.64.244
-  port: 443
-  udp: true
-  type: vless
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
-  tls: true
-  reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-    short-id: 3931b14844ada3ca
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
 - name: 🇵🇱 波兰 (Poland) 06
-  server: 217.30.10.44
-  port: 9071
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 07
-  server: 195.206.235.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: 5cbfeb6eeec6c9d0
-  servername: 85d9e9g.pl17.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df97e0be0d84
-- name: 🇵🇱 波兰 (Poland) 08
-  server: 151.115.101.142
+  server: 151.115.101.137
   port: 443
   udp: true
   type: trojan
-  password: PogNeek8Yh2tkoL-SPqroS86LVUMRXj3
-  sni: static.24ip.me
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 09
-  server: 103.112.70.144
-  port: 32812
+  password: bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w
+  sni: 151.115.101.137
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 (Poland) 07
+  server: shnele1vk.cryposikel.ru
+  port: 443
   udp: true
   type: vless
-  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  uuid: ef091b20-e38b-43c7-90ef-18f242fb6aca
+  flow: xtls-rprx-vision
+  tls: true
+  servername: shnele1vk.cryposikel.ru
+  skip-cert-verify: false
+  client-fingerprint: qq
+- name: 🇵🇱 波兰 (Poland) 08
+  server: 82.118.22.161
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
-    short-id: d43a51d6b0196f97
-  servername: pl2.jetstoreapp.ru
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 9d0812dacc59
-- name: 🇵🇱 波兰 (Poland) 10
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 09
   server: 150.251.113.34
   port: 443
   udp: true
@@ -111,7 +105,7 @@ proxies:
     public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
     short-id: 150a627d15154cf2
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -126,7 +120,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07
   - 🇵🇱 波兰 (Poland) 08
   - 🇵🇱 波兰 (Poland) 09
-  - 🇵🇱 波兰 (Poland) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -141,6 +134,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07
   - 🇵🇱 波兰 (Poland) 08
   - 🇵🇱 波兰 (Poland) 09
-  - 🇵🇱 波兰 (Poland) 10
 rules:
 - MATCH,PROXIES

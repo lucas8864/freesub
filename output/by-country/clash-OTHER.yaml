@@ -4,32 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇲 缅甸 (Myanmar) 01
-  server: 104.21.75.4
+- name: 🌐 其他地区 (Other) 01
+  server: 172.64.145.93
   port: 443
   udp: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  servername: guanwang.awsno.com
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    path: /hls/cctv5phd.m3u8
     headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
+      Host: guanwang.awsno.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇲 缅甸 (Myanmar) 01
+  - 🌐 其他地区 (Other) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇲 缅甸 (Myanmar) 01
+  - 🌐 其他地区 (Other) 01
 rules:
 - MATCH,PROXIES

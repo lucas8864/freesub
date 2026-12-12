@@ -4,25 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇲🇲 缅甸 (Myanmar) 01",
-      "server": "104.21.75.4",
+      "type": "trojan",
+      "tag": "🇮🇩 印尼 (Indonesia) 01",
+      "server": "170.114.45.6",
       "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
+      "password": "4d14d439-4f2e-4b71-a0e2-b49ed44c9396",
       "tls": {
         "enabled": true,
-        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "support.nathaya.web.id",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
+        "path": "/trojan-ws",
         "headers": {
-          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
+          "Host": "id2.nathaya.web.id"
         }
       }
     },
@@ -31,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇲 缅甸 (Myanmar) 01"
+        "🇮🇩 印尼 (Indonesia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇲 缅甸 (Myanmar) 01"
+        "🇮🇩 印尼 (Indonesia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

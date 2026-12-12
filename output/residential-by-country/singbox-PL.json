@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇱 智利 (Chile) 01",
-      "server": "170.239.86.176",
-      "server_port": 40708,
-      "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/arki"
+      "type": "trojan",
+      "tag": "🇵🇱 波兰 (Poland) 01 (家宽)",
+      "server": "nownl.cishosts.org",
+      "server_port": 8443,
+      "password": "0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA",
+      "tls": {
+        "enabled": true,
+        "server_name": "nownl.cishosts.org",
+        "insecure": false
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01"
+        "🇵🇱 波兰 (Poland) 01 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01"
+        "🇵🇱 波兰 (Poland) 01 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

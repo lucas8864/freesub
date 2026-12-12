@@ -16,28 +16,37 @@ proxies:
     public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
-  server: hkff.fzvip1.com
-  port: 27110
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 02 (家宽)
+  server: nownl.cishosts.org
+  port: 8443
   udp: true
   type: trojan
-  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  password: 0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA
+  sni: nownl.cishosts.org
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 03 (移动家宽)
+  server: 206.1.96.242
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  - 🇵🇱 波兰 (Poland) 02 (家宽)
+  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  - 🇵🇱 波兰 (Poland) 02 (家宽)
+  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽)
 rules:
 - MATCH,PROXIES

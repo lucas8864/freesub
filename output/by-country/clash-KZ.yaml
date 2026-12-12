@@ -5,6 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
+  server: 38.180.207.237
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9d4471f8-9fb9-4d96-96d8-7ae5f17d098b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    short-id: c47eebaddf019503
+  servername: kz2.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
+  server: 168.113.128.68
+  port: 20107
+  udp: true
+  type: vless
+  uuid: 5f706982-432e-4f24-b2a9-0c25cd70a231
+  flow: xtls-rprx-vision
+  tls: true
+  servername: giantbarrel.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
   server: 38.107.234.57
   port: 80
   udp: true
@@ -15,17 +39,67 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
+    headers:
+      Host: google.com
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
+  server: 721a6718.nosok-top.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 28e15f7b-2ea7-4bbd-b9b5-55e2a8bac11f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: kh2TWmA1TNgVJcfLD8Ychy_M2xnrk8TNZl46h5Mvs0Y
+    short-id: 9c2378562188c3cb
+  servername: 721a6718.nosok-top.com
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05
+  server: kz-ru.luma-node.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 01df221c-7388-4c3c-b82f-3e885a00db7f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jwcL3BKPzpqMNh2NlzveL6eHztmlaOUDzZcLvbiI7U8
+    short-id: 019615fbd35ce7f5
+  servername: kz.luma-node.com
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06
+  server: 38.107.234.57
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06
 rules:
 - MATCH,PROXIES
