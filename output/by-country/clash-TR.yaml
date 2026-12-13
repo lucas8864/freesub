@@ -5,48 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01
-  server: 155.103.70.195
-  port: 26779
+  server: shieldheart.safezone.cv
+  port: 7030
   udp: true
   type: vmess
-  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  uuid: Telegram_MojiVPN
   alterId: 0
   cipher: auto
-- name: 🇹🇷 土耳其 (Turkey) 02
-  server: 45.151.31.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6R0TLJAkg7iU6i8cZxhTlAh4XbcjN9bTId8pC9_pYSE
-    short-id: deb082597de3b923
-  servername: tr1.nfnpx.online
-  client-fingerprint: firefox
-- name: 🇹🇷 土耳其 (Turkey) 03
-  server: 45.92.219.110
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01
-  - 🇹🇷 土耳其 (Turkey) 02
-  - 🇹🇷 土耳其 (Turkey) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01
-  - 🇹🇷 土耳其 (Turkey) 02
-  - 🇹🇷 土耳其 (Turkey) 03
 rules:
 - MATCH,PROXIES

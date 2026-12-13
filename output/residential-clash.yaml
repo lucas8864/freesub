@@ -4,49 +4,40 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  server: 154.9.247.40
+- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
+  server: 188.132.174.106
   port: 443
   udp: true
   type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 02 (家宽)
-  server: nownl.cishosts.org
-  port: 8443
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽)
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
   udp: true
-  type: trojan
-  password: 0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA
-  sni: nownl.cishosts.org
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 03 (移动家宽)
-  server: 206.1.96.242
-  port: 4050
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  - 🇵🇱 波兰 (Poland) 02 (家宽)
-  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽)
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  - 🇵🇱 波兰 (Poland) 02 (家宽)
-  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽)
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽)
 rules:
 - MATCH,PROXIES
