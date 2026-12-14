@@ -6,6 +6,23 @@
     {
       "type": "vless",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01",
+      "server": "88.216.127.89",
+      "server_port": 443,
+      "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app.streamru19.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02",
       "server": "45.15.179.54",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
@@ -28,14 +45,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01"
+        "🇱🇹 立陶宛 (Lithuania) 01",
+        "🇱🇹 立陶宛 (Lithuania) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01"
+        "🇱🇹 立陶宛 (Lithuania) 01",
+        "🇱🇹 立陶宛 (Lithuania) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

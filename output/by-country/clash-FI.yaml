@@ -5,80 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
+  server: 65.109.182.74
+  port: 8585
+  udp: true
+  type: vless
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+- name: 🇫🇮 芬兰 (Finland) 02
   server: 213.176.92.148
   port: 40647
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 02
-  server: 144.31.7.230
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
-    short-id: a1de153fb7a7709c
-  servername: fin6.starmy.store
-  client-fingerprint: edge
 - name: 🇫🇮 芬兰 (Finland) 03
-  server: 109.172.54.170
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 9f195b92-1122-51ce-84de-13f339786fed
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc
-    short-id: 36a7c1d53916950c
-  servername: fi.illusion-vpn.ru
-  client-fingerprint: ''
-- name: 🇫🇮 芬兰 (Finland) 04
-  server: 177.202.79.39
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4bb44798-b7a3-4f82-92ad-8ac811dc7f7e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg
-    short-id: da4d87fa
-  servername: hshdb.pashalloh.org
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 05
-  server: 45.15.165.61
-  port: 443
-  udp: true
-  type: vless
-  uuid: fab71197-5598-4a76-bbae-2fa987aee399
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  servername: fi.nepulsed.org
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 06
-  server: 89.22.224.146
-  port: 43788
-  udp: true
-  type: vless
-  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
-  tls: true
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 07
   server: 77.83.247.149
   port: 443
   udp: true
@@ -90,18 +29,6 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 08
-  server: filasssa2.white-aist.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 455cb695-7ba2-4e31-9b18-ab5574960110
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sGlaNHK8ML5XFA2XDMhnKh6fOfGQPjdP0IXQWCWKsSA
-  servername: filasssa2.white-aist.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -111,11 +38,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
   - 🇫🇮 芬兰 (Finland) 03
-  - 🇫🇮 芬兰 (Finland) 04
-  - 🇫🇮 芬兰 (Finland) 05
-  - 🇫🇮 芬兰 (Finland) 06
-  - 🇫🇮 芬兰 (Finland) 07
-  - 🇫🇮 芬兰 (Finland) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -124,10 +46,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
   - 🇫🇮 芬兰 (Finland) 03
-  - 🇫🇮 芬兰 (Finland) 04
-  - 🇫🇮 芬兰 (Finland) 05
-  - 🇫🇮 芬兰 (Finland) 06
-  - 🇫🇮 芬兰 (Finland) 07
-  - 🇫🇮 芬兰 (Finland) 08
 rules:
 - MATCH,PROXIES
