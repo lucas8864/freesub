@@ -4,30 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽)",
-      "server": "204.138.145.163",
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
+      "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
-      "uuid": "9e92bb57-2332-4c30-bb97-f269a94e53a3",
-      "flow": "xtls-rprx-vision",
+      "password": "2902c46c8493",
       "tls": {
         "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s",
-          "short_id": "296654cee8d6832e"
-        }
+        "server_name": "px.ads.linkedin.com",
+        "insecure": true
       }
     },
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽)",
-      "server": "188.132.174.106",
+      "server": "79.182.72.146",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -36,7 +27,7 @@
         "server_name": "6eceedt.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -46,43 +37,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 03 (家宽)",
-      "server": "66.132.239.9",
-      "server_port": 1443,
-      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "v1-dy.ixigua.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
-          "short_id": "c0056ef5"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽)",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽)",
-        "🇺🇸 美国 (United States) 03 (家宽)"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
+        "🇹🇷 土耳其 (Turkey) 02 (移动家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽)",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽)",
-        "🇺🇸 美国 (United States) 03 (家宽)"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
+        "🇹🇷 土耳其 (Turkey) 02 (移动家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

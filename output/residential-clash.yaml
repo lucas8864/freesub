@@ -4,21 +4,16 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽)
-  server: 204.138.145.163
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  server: er8u54dh.df6h451rh.xin
   port: 443
   udp: true
-  type: vless
-  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
-    short-id: 296654cee8d6832e
-  servername: www.microsoft.com
-  client-fingerprint: chrome
+  type: anytls
+  password: 2902c46c8493
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
 - name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
-  server: 188.132.174.106
+  server: 79.182.72.146
   port: 443
   udp: true
   type: vless
@@ -29,35 +24,20 @@ proxies:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: random
-- name: 🇺🇸 美国 (United States) 03 (家宽)
-  server: 66.132.239.9
-  port: 1443
-  udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
-    short-id: c0056ef5
-  servername: v1-dy.ixigua.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
   - 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
-  - 🇺🇸 美国 (United States) 03 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
   - 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
-  - 🇺🇸 美国 (United States) 03 (家宽)
 rules:
 - MATCH,PROXIES

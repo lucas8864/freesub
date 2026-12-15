@@ -18,6 +18,19 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 02
+  server: 169.40.37.218
+  port: 25330
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  servername: 35752dr.es1.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇸🇨 塞舌尔 (Seychelles) 03
   server: 196.242.3.52
   port: 443
   udp: true
@@ -30,35 +43,6 @@ proxies:
     short-id: 495b02e4ce9bacd3
   servername: da1c91t.es2.hopnode.icu
   client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 03
-  server: 169.40.37.218
-  port: 25330
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
-  servername: 35752dr.es1.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 04
-  server: 156.226.174.41
-  port: 3232
-  udp: true
-  type: trojan
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  sni: t29.emnode.top
-  skip-cert-verify: false
-- name: 🇸🇨 塞舌尔 (Seychelles) 05
-  server: 156.226.174.41
-  port: 8773
-  udp: true
-  type: trojan
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  sni: t21.emnode.top
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,8 +51,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01
   - 🇸🇨 塞舌尔 (Seychelles) 02
   - 🇸🇨 塞舌尔 (Seychelles) 03
-  - 🇸🇨 塞舌尔 (Seychelles) 04
-  - 🇸🇨 塞舌尔 (Seychelles) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,7 +59,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01
   - 🇸🇨 塞舌尔 (Seychelles) 02
   - 🇸🇨 塞舌尔 (Seychelles) 03
-  - 🇸🇨 塞舌尔 (Seychelles) 04
-  - 🇸🇨 塞舌尔 (Seychelles) 05
 rules:
 - MATCH,PROXIES

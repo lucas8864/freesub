@@ -5,16 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01
-  server: 13.227.65.121
-  port: 80
+  server: 8.213.215.69
+  port: 53612
   udp: true
-  type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  type: vmess
+  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
+    path: /111
 - name: 🇹🇭 泰国 (Thailand) 02
   server: aisplay.ais.co.th
   port: 80
