@@ -4,12 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇪🇸 西班牙 (Spain) 01",
-      "server": "5.188.181.201",
-      "server_port": 9020,
-      "method": "aes-256-cfb",
-      "password": "BNmAXXxAHYpTRdzu"
+      "server": "212.227.235.66",
+      "server_port": 2053,
+      "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU",
+          "short_id": "385366c80310403d"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -20,54 +32,12 @@
       "password": "qItG8SueYQcP"
     },
     {
-      "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 03",
-      "server": "212.227.235.66",
-      "server_port": 2053,
-      "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU",
-          "short_id": "385366c80310403d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 04",
-      "server": "2f32c9x.es17.hollins.pics",
-      "server_port": 443,
-      "uuid": "004c6132-9af7-550a-aa73-ce5f8986dbcf",
-      "tls": {
-        "enabled": true,
-        "server_name": "2f32c9x.es17.hollins.pics",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "m5xk3pC0vlxSZfdyYEVcDOcgefZEVXXOhygkRFiB1G8",
-          "short_id": "be038a1c29427792"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇸 西班牙 (Spain) 01",
-        "🇪🇸 西班牙 (Spain) 02",
-        "🇪🇸 西班牙 (Spain) 03",
-        "🇪🇸 西班牙 (Spain) 04"
+        "🇪🇸 西班牙 (Spain) 02"
       ]
     },
     {
@@ -75,9 +45,7 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01",
-        "🇪🇸 西班牙 (Spain) 02",
-        "🇪🇸 西班牙 (Spain) 03",
-        "🇪🇸 西班牙 (Spain) 04"
+        "🇪🇸 西班牙 (Spain) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

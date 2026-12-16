@@ -20,12 +20,68 @@
       "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 03",
+      "server": "95.177.87.46",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 04",
+      "server": "95.177.87.46",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 05",
+      "server": "95.177.87.56",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 06",
+      "server": "154.47.19.226",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇦🇹 奥地利 (Austria) 01",
-        "🇦🇹 奥地利 (Austria) 02"
+        "🇦🇹 奥地利 (Austria) 02",
+        "🇦🇹 奥地利 (Austria) 03",
+        "🇦🇹 奥地利 (Austria) 04",
+        "🇦🇹 奥地利 (Austria) 05",
+        "🇦🇹 奥地利 (Austria) 06"
       ]
     },
     {
@@ -33,7 +89,11 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇹 奥地利 (Austria) 01",
-        "🇦🇹 奥地利 (Austria) 02"
+        "🇦🇹 奥地利 (Austria) 02",
+        "🇦🇹 奥地利 (Austria) 03",
+        "🇦🇹 奥地利 (Austria) 04",
+        "🇦🇹 奥地利 (Austria) 05",
+        "🇦🇹 奥地利 (Austria) 06"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
