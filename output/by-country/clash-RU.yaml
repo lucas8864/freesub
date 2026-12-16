@@ -5,66 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 222.167.237.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
-  tls: true
-  servername: myrtle-sound.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 86851c9f1da3ba07
-- name: 🇷🇺 俄罗斯 (Russia) 02
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 (Russia) 03
-  server: nd2.efv.me
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5b8b7a66-9e15-473b-8c67-ac3fa7191808
-  tls: true
-  servername: nd2.efv.me
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: media.60d44c201fc77d48.SessionGateway
-- name: 🇷🇺 俄罗斯 (Russia) 04
-  server: 168.113.187.116
-  port: 443
-  udp: true
-  type: vless
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: files.vpvi.store
-  skip-cert-verify: false
-  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01
-  - 🇷🇺 俄罗斯 (Russia) 02
-  - 🇷🇺 俄罗斯 (Russia) 03
-  - 🇷🇺 俄罗斯 (Russia) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01
-  - 🇷🇺 俄罗斯 (Russia) 02
-  - 🇷🇺 俄罗斯 (Russia) 03
-  - 🇷🇺 俄罗斯 (Russia) 04
 rules:
 - MATCH,PROXIES
