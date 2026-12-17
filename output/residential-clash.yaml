@@ -4,54 +4,59 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
-  server: h1.woyaosongwaimai.top
-  port: 55102
-  udp: true
-  type: anytls
-  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-  sni: atlhk2.jueduibupao.top
-  skip-cert-verify: false
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽)
+- name: 🇻🇳 越南 (Vietnam) 01 (家宽)
   server: 123.31.38.177
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
-  server: 56481.df6h451rh.xin
-  port: 443
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽)
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: images.ctfassets.net
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
-  server: rtifgjdr.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
+  server: ibsdsf.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) R64
+  server: 87.82.61.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
-  - 🇻🇳 越南 (Vietnam) 02 (家宽)
+  - 🇻🇳 越南 (Vietnam) 01 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽)
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
-  - 🇻🇳 越南 (Vietnam) 02 (家宽)
+  - 🇻🇳 越南 (Vietnam) 01 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽)
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽)
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64
 rules:
 - MATCH,PROXIES

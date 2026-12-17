@@ -5,14 +5,15 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇨🇳 CN 01",
-      "server": "39.108.113.127",
-      "server_port": 10086,
-      "uuid": "c2739007-0b45-4799-8c8f-63265965d926",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 01",
+      "server": "172.111.130.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -20,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01"
+        "🇷🇴 罗马尼亚 (Romania) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01"
+        "🇷🇴 罗马尼亚 (Romania) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
