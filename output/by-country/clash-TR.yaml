@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 02
-  server: 188.132.174.106
+  server: 79.182.72.146
   port: 443
   udp: true
   type: vless
@@ -27,7 +27,14 @@ proxies:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 03
+  server: 185.93.68.214
+  port: 2053
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +42,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01
   - 🇹🇷 土耳其 (Turkey) 02
+  - 🇹🇷 土耳其 (Turkey) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +50,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01
   - 🇹🇷 土耳其 (Turkey) 02
+  - 🇹🇷 土耳其 (Turkey) 03
 rules:
 - MATCH,PROXIES

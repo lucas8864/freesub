@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) R64
-  server: 87.82.61.106
+- name: 🇬🇷 希腊 (Greece) 01
+  server: 82.47.179.25
   port: 52014
   udp: true
   type: vless
@@ -22,12 +22,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64
+  - 🇬🇷 希腊 (Greece) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64
+  - 🇬🇷 希腊 (Greece) 01
 rules:
 - MATCH,PROXIES

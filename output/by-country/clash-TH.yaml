@@ -33,28 +33,6 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 04
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 05
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,8 +41,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01
   - 🇹🇭 泰国 (Thailand) 02
   - 🇹🇭 泰国 (Thailand) 03
-  - 🇹🇭 泰国 (Thailand) 04
-  - 🇹🇭 泰国 (Thailand) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,7 +49,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01
   - 🇹🇭 泰国 (Thailand) 02
   - 🇹🇭 泰国 (Thailand) 03
-  - 🇹🇭 泰国 (Thailand) 04
-  - 🇹🇭 泰国 (Thailand) 05
 rules:
 - MATCH,PROXIES

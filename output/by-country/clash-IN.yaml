@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01
+  server: 155.117.141.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇳 印度 (India) 02
+  server: 172.105.39.124
+  port: 7002
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: 🇮🇳 印度 (India) 03
   server: 155.117.141.7
   port: 52014
   udp: true
@@ -17,7 +31,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇮🇳 印度 (India) 02
+- name: 🇮🇳 印度 (India) 04
+  server: 155.117.141.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 05
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -29,8 +54,8 @@ proxies:
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
   client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 03
-  server: in.smrtai.top
+- name: 🇮🇳 印度 (India) 06
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
@@ -40,8 +65,8 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 04
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 07
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -50,8 +75,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 13.140.56.100
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +84,9 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02
   - 🇮🇳 印度 (India) 03
   - 🇮🇳 印度 (India) 04
+  - 🇮🇳 印度 (India) 05
+  - 🇮🇳 印度 (India) 06
+  - 🇮🇳 印度 (India) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,5 +96,8 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02
   - 🇮🇳 印度 (India) 03
   - 🇮🇳 印度 (India) 04
+  - 🇮🇳 印度 (India) 05
+  - 🇮🇳 印度 (India) 06
+  - 🇮🇳 印度 (India) 07
 rules:
 - MATCH,PROXIES
