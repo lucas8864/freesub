@@ -30,17 +30,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04
-  server: 136.176.200.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 05
   server: 136.176.200.15
   port: 11371
   udp: true
@@ -51,22 +40,27 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 06
+- name: 🇹🇼 中国台湾 (Taiwan) 05
   server: 103.115.109.49
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https
+  sni: off,tw
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 07
-  server: 160.187.100.109
-  port: 443
+- name: 🇹🇼 中国台湾 (Taiwan) 06
+  server: 61.228.115.2
+  port: 8443
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
-  skip-cert-verify: true
+  type: vless
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: XCL389t6_Jiabw6hTUDYumXpL_pXlQyuFAb9STMBOnc
+    short-id: ea132acc
+  servername: v1-dy.ixigua.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,7 +72,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 04
   - 🇹🇼 中国台湾 (Taiwan) 05
   - 🇹🇼 中国台湾 (Taiwan) 06
-  - 🇹🇼 中国台湾 (Taiwan) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -90,6 +83,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 04
   - 🇹🇼 中国台湾 (Taiwan) 05
   - 🇹🇼 中国台湾 (Taiwan) 06
-  - 🇹🇼 中国台湾 (Taiwan) 07
 rules:
 - MATCH,PROXIES

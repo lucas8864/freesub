@@ -14,6 +14,27 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 02",
+      "server": "155.117.141.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 03",
       "server": "155.117.141.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -34,7 +55,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 03",
+      "tag": "🇮🇳 印度 (India) 04",
       "server": "155.117.141.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -43,20 +64,6 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
       }
     },
     {
@@ -80,6 +87,35 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 06",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 07",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0242"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -88,7 +124,9 @@
         "🇮🇳 印度 (India) 02",
         "🇮🇳 印度 (India) 03",
         "🇮🇳 印度 (India) 04",
-        "🇮🇳 印度 (India) 05"
+        "🇮🇳 印度 (India) 05",
+        "🇮🇳 印度 (India) 06",
+        "🇮🇳 印度 (India) 07"
       ]
     },
     {
@@ -99,7 +137,9 @@
         "🇮🇳 印度 (India) 02",
         "🇮🇳 印度 (India) 03",
         "🇮🇳 印度 (India) 04",
-        "🇮🇳 印度 (India) 05"
+        "🇮🇳 印度 (India) 05",
+        "🇮🇳 印度 (India) 06",
+        "🇮🇳 印度 (India) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

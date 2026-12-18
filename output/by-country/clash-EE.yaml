@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02
-  server: 158.173.197.7
+  server: 158.173.197.16
   port: 52014
   udp: true
   type: vless
@@ -23,9 +23,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03
-  server: 158.173.197.16
+  server: 158.173.197.7
   port: 52014
   udp: true
   type: vless
@@ -49,20 +49,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 05
-  server: 2.27.243.120
-  port: 443
+  server: 216.24.57.1
+  port: 2095
   udp: true
   type: vless
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  tls: true
-  servername: germanyhetz.onlineblog.ir
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
   network: httpupgrade
   httpupgrade-opts:
     path: /
     headers:
-      Host: ''
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select
