@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 01",
-      "server": "39.108.113.127",
-      "server_port": 10086,
-      "uuid": "c2739007-0b45-4799-8c8f-63265965d926",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
+      "type": "anytls",
+      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽)",
+      "server": "h1.woyaosongwaimai.top",
+      "server_port": 55014,
+      "password": "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5",
+      "tls": {
+        "enabled": true,
+        "server_name": "atlkr1.jueduibupao.top",
+        "insecure": false
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01"
+        "🇰🇷 韩国 (South Korea) 01 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01"
+        "🇰🇷 韩国 (South Korea) 01 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

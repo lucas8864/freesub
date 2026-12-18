@@ -5,27 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01
-  server: 158.173.18.209
+  server: 158.173.18.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇺 澳大利亚 (Australia) 02
-  server: 87.121.33.113
-  port: 443
+  server: 158.173.18.209
+  port: 19999
   udp: true
-  type: trojan
-  password: UX82473651
-  sni: glad-mallard.otter826.click
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇺 澳大利亚 (Australia) 03
-  server: liked-doe.otter826.click
+  server: 87.121.33.206
   port: 443
   udp: true
   type: trojan
   password: UX82473651
-  sni: liked-doe.otter826.click
+  sni: inviting-serval.otter826.click
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 04
   server: 158.173.18.208
@@ -39,14 +38,22 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 05
-  server: 87.121.33.206
+  server: 87.121.33.34
   port: 443
   udp: true
   type: trojan
   password: UX82473651
-  sni: inviting-serval.otter826.click
-  skip-cert-verify: true
+  sni: liked-doe.otter826.click
+  skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 06
+  server: 87.121.33.113
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: glad-mallard.otter826.click
+  skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 07
   server: 159.13.55.48
   port: 20000
   udp: true
@@ -67,6 +74,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 04
   - 🇦🇺 澳大利亚 (Australia) 05
   - 🇦🇺 澳大利亚 (Australia) 06
+  - 🇦🇺 澳大利亚 (Australia) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,5 +86,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 04
   - 🇦🇺 澳大利亚 (Australia) 05
   - 🇦🇺 澳大利亚 (Australia) 06
+  - 🇦🇺 澳大利亚 (Australia) 07
 rules:
 - MATCH,PROXIES
