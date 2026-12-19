@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  server: pqhinet.lajichang.xyz
-  port: 2053
-  udp: true
-  type: trojan
-  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽)
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽)
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -27,8 +12,23 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
-  server: rtifgjdr.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 🇻🇳 越南 (Vietnam) 03 (家宽)
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
+  server: ibsdsf.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
@@ -41,17 +41,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  - 🇻🇳 越南 (Vietnam) 02 (家宽)
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽)
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  - 🇻🇳 越南 (Vietnam) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  - 🇻🇳 越南 (Vietnam) 02 (家宽)
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽)
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
+  - 🇻🇳 越南 (Vietnam) 03 (家宽)
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
 rules:
 - MATCH,PROXIES
