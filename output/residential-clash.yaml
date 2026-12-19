@@ -27,22 +27,14 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
-  server: h1.woyaosongwaimai.top
-  port: 55102
+- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
   udp: true
   type: anytls
-  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-  sni: atlhk2.jueduibupao.top
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 05 (家宽)
-  server: h1.woyaosongwaimai.top
-  port: 55014
-  udp: true
-  type: anytls
-  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-  sni: atlkr1.jueduibupao.top
-  skip-cert-verify: false
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,8 +43,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
   - 🇻🇳 越南 (Vietnam) 02 (家宽)
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽)
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
-  - 🇰🇷 韩国 (South Korea) 05 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,7 +52,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
   - 🇻🇳 越南 (Vietnam) 02 (家宽)
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽)
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽)
-  - 🇰🇷 韩国 (South Korea) 05 (家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽)
 rules:
 - MATCH,PROXIES

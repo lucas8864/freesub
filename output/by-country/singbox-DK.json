@@ -17,32 +17,18 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇩🇰 丹麦 (Denmark) 02",
-      "server": "52.77.222.153",
-      "server_port": 10000,
-      "password": "wWy7LbUXOkb6IOmtH2PhW4az",
-      "tls": {
-        "enabled": true,
-        "server_name": "sg-transit-1.nebulacloud.win",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇰 丹麦 (Denmark) 01",
-        "🇩🇰 丹麦 (Denmark) 02"
+        "🇩🇰 丹麦 (Denmark) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇰 丹麦 (Denmark) 01",
-        "🇩🇰 丹麦 (Denmark) 02"
+        "🇩🇰 丹麦 (Denmark) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

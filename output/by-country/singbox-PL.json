@@ -22,9 +22,9 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 03",
-      "server": "144.31.171.20",
+      "server": "144.31.171.12",
       "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
       "tls": {
         "enabled": true,
         "server_name": "pl2.omgcloud.ru",
@@ -48,10 +48,30 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 05",
-      "server": "178.95.224.8",
-      "server_port": 1270,
+      "server": "79.182.72.87",
+      "server_port": 443,
+      "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+      "tls": {
+        "enabled": true,
+        "server_name": "0dbe20t.pl9.pellwick.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
+          "short_id": "a0b179dd8354b7b2"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 06",
+      "server": "178.95.224.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -62,7 +82,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 06",
+      "tag": "🇵🇱 波兰 (Poland) 07",
       "server": "82.24.154.10",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
@@ -78,26 +98,6 @@
           "enabled": true,
           "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
           "short_id": "4fe1be6dc5eb3a59"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 07",
-      "server": "79.182.72.87",
-      "server_port": 443,
-      "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-      "tls": {
-        "enabled": true,
-        "server_name": "0dbe20t.pl9.pellwick.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
-          "short_id": "a0b179dd8354b7b2"
         }
       }
     },
