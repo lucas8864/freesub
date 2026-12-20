@@ -12,18 +12,43 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02",
+      "server": "152.233.3.33",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 03",
+      "server": "47.254.207.124",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 马来西亚 (Malaysia) 01"
+        "🇲🇾 马来西亚 (Malaysia) 01",
+        "🇲🇾 马来西亚 (Malaysia) 02",
+        "🇲🇾 马来西亚 (Malaysia) 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 马来西亚 (Malaysia) 01"
+        "🇲🇾 马来西亚 (Malaysia) 01",
+        "🇲🇾 马来西亚 (Malaysia) 02",
+        "🇲🇾 马来西亚 (Malaysia) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

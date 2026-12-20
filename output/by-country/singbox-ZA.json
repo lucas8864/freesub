@@ -4,28 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 01",
-      "server": "187.55.160.9",
-      "server_port": 443,
-      "uuid": "77eb76eb-3926-461d-93ae-1f876461a5c7",
-      "tls": {
-        "enabled": true,
-        "server_name": "alder-fen.cdn.cachefleet.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "lqf494l6wg00q71y"
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 02",
+      "tag": "🇿🇦 南非 (South Africa) 01",
       "server": "102.37.156.224",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -33,7 +13,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 03",
+      "tag": "🇿🇦 南非 (South Africa) 02",
       "server": "102.133.165.160",
       "server_port": 16233,
       "method": "chacha20-ietf-poly1305",
@@ -41,21 +21,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 04",
+      "tag": "🇿🇦 南非 (South Africa) 03",
       "server": "217.217.207.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 05",
-      "server": "217.217.207.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -72,9 +39,7 @@
         "auto",
         "🇿🇦 南非 (South Africa) 01",
         "🇿🇦 南非 (South Africa) 02",
-        "🇿🇦 南非 (South Africa) 03",
-        "🇿🇦 南非 (South Africa) 04",
-        "🇿🇦 南非 (South Africa) 05"
+        "🇿🇦 南非 (South Africa) 03"
       ]
     },
     {
@@ -83,9 +48,7 @@
       "outbounds": [
         "🇿🇦 南非 (South Africa) 01",
         "🇿🇦 南非 (South Africa) 02",
-        "🇿🇦 南非 (South Africa) 03",
-        "🇿🇦 南非 (South Africa) 04",
-        "🇿🇦 南非 (South Africa) 05"
+        "🇿🇦 南非 (South Africa) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

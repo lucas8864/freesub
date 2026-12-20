@@ -28,6 +28,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇵🇭 菲律宾 (Philippines) 03
+  server: 217.119.143.8
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇵🇭 菲律宾 (Philippines) 01
   - 🇵🇭 菲律宾 (Philippines) 02
+  - 🇵🇭 菲律宾 (Philippines) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇵🇭 菲律宾 (Philippines) 01
   - 🇵🇭 菲律宾 (Philippines) 02
+  - 🇵🇭 菲律宾 (Philippines) 03
 rules:
 - MATCH,PROXIES

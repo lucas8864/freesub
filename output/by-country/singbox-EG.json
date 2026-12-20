@@ -4,12 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇪🇬 埃及 (Egypt) 01",
-      "server": "87.83.235.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "87.83.235.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "vmess",
@@ -25,26 +38,12 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇪🇬 埃及 (Egypt) 03",
-      "server": "87.83.235.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇬 埃及 (Egypt) 01",
-        "🇪🇬 埃及 (Egypt) 02",
-        "🇪🇬 埃及 (Egypt) 03"
+        "🇪🇬 埃及 (Egypt) 02"
       ]
     },
     {
@@ -52,8 +51,7 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇬 埃及 (Egypt) 01",
-        "🇪🇬 埃及 (Egypt) 02",
-        "🇪🇬 埃及 (Egypt) 03"
+        "🇪🇬 埃及 (Egypt) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

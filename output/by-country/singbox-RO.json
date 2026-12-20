@@ -4,42 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 01",
-      "server": "149.102.239.195",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 02",
-      "server": "172.111.130.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03",
-      "server": "172.111.130.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 04",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 01",
       "server": "79.108.166.145",
       "server_port": 443,
       "uuid": "a11fcb74-7ad3-5f29-acb0-d8d86e927572",
@@ -59,14 +25,39 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 02",
+      "server": "172.111.130.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03",
+      "server": "172.111.130.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01",
         "🇷🇴 罗马尼亚 (Romania) 02",
-        "🇷🇴 罗马尼亚 (Romania) 03",
-        "🇷🇴 罗马尼亚 (Romania) 04"
+        "🇷🇴 罗马尼亚 (Romania) 03"
       ]
     },
     {
@@ -75,8 +66,7 @@
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01",
         "🇷🇴 罗马尼亚 (Romania) 02",
-        "🇷🇴 罗马尼亚 (Romania) 03",
-        "🇷🇴 罗马尼亚 (Romania) 04"
+        "🇷🇴 罗马尼亚 (Romania) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

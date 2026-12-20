@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01
-  server: 168.222.66.18
+  server: 168.222.66.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇷 土耳其 (Turkey) 02
-  server: 168.222.66.9
+  server: 168.222.66.18
   port: 19999
   udp: true
   type: ss
@@ -41,29 +41,12 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 05
-  server: 188.132.174.106
-  port: 443
+  server: trtn.fusetea.ir
+  port: 4050
   udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 06
-  server: fa4fa90a22.xorvia.ir
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
-  flow: xtls-rprx-vision
-  tls: true
-  servername: rcnlhy.qevdul.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
 proxy-groups:
 - name: PROXIES
   type: select
@@ -74,7 +57,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 03
   - 🇹🇷 土耳其 (Turkey) 04
   - 🇹🇷 土耳其 (Turkey) 05
-  - 🇹🇷 土耳其 (Turkey) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -85,6 +67,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 03
   - 🇹🇷 土耳其 (Turkey) 04
   - 🇹🇷 土耳其 (Turkey) 05
-  - 🇹🇷 土耳其 (Turkey) 06
 rules:
 - MATCH,PROXIES

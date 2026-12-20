@@ -35,6 +35,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 04
+  server: 87.229.48.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,6 +54,7 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 01
   - 🇮🇩 印尼 (Indonesia) 02
   - 🇮🇩 印尼 (Indonesia) 03
+  - 🇮🇩 印尼 (Indonesia) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -51,5 +63,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 01
   - 🇮🇩 印尼 (Indonesia) 02
   - 🇮🇩 印尼 (Indonesia) 03
+  - 🇮🇩 印尼 (Indonesia) 04
 rules:
 - MATCH,PROXIES
