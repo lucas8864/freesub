@@ -38,23 +38,23 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 05
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
   uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 05
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select

@@ -5,12 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 南非 (South Africa) 01
-  server: 102.133.165.160
-  port: 16233
+  server: 187.55.160.9
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  type: vless
+  uuid: 77eb76eb-3926-461d-93ae-1f876461a5c7
+  tls: true
+  servername: alder-fen.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
 - name: 🇿🇦 南非 (South Africa) 02
   server: 102.37.156.224
   port: 443
@@ -19,6 +25,13 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
 - name: 🇿🇦 南非 (South Africa) 03
+  server: 102.133.165.160
+  port: 16233
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+- name: 🇿🇦 南非 (South Africa) 04
   server: 217.217.207.8
   port: 1270
   udp: true
@@ -29,7 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇿🇦 南非 (South Africa) 04
+- name: 🇿🇦 南非 (South Africa) 05
   server: 217.217.207.17
   port: 1270
   udp: true
@@ -49,6 +62,7 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 02
   - 🇿🇦 南非 (South Africa) 03
   - 🇿🇦 南非 (South Africa) 04
+  - 🇿🇦 南非 (South Africa) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,5 +72,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 02
   - 🇿🇦 南非 (South Africa) 03
   - 🇿🇦 南非 (South Africa) 04
+  - 🇿🇦 南非 (South Africa) 05
 rules:
 - MATCH,PROXIES

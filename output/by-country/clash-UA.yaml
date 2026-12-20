@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01
-  server: 178.94.237.18
+  server: 178.94.237.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02
-  server: 178.94.237.9
+  server: 178.94.237.18
   port: 19999
   udp: true
   type: ss
@@ -31,6 +31,12 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇺🇦 乌克兰 (Ukraine) 04
+  server: 87.76.154.28
+  port: 57231
+  udp: true
+  type: vless
+  uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +45,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 01
   - 🇺🇦 乌克兰 (Ukraine) 02
   - 🇺🇦 乌克兰 (Ukraine) 03
+  - 🇺🇦 乌克兰 (Ukraine) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,5 +54,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 01
   - 🇺🇦 乌克兰 (Ukraine) 02
   - 🇺🇦 乌克兰 (Ukraine) 03
+  - 🇺🇦 乌克兰 (Ukraine) 04
 rules:
 - MATCH,PROXIES

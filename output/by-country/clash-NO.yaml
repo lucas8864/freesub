@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇴 挪威 (Norway) 01
-  server: 217.79.117.20
-  port: 19999
+  server: 84.75.165.24
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 02
   server: 82.40.51.17
   port: 1270
@@ -34,6 +38,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 04
+  server: 82.40.51.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇴 挪威 (Norway) 05
   server: 82.40.51.15
   port: 11371
   udp: true
@@ -53,6 +68,7 @@ proxy-groups:
   - 🇳🇴 挪威 (Norway) 02
   - 🇳🇴 挪威 (Norway) 03
   - 🇳🇴 挪威 (Norway) 04
+  - 🇳🇴 挪威 (Norway) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,5 +78,6 @@ proxy-groups:
   - 🇳🇴 挪威 (Norway) 02
   - 🇳🇴 挪威 (Norway) 03
   - 🇳🇴 挪威 (Norway) 04
+  - 🇳🇴 挪威 (Norway) 05
 rules:
 - MATCH,PROXIES

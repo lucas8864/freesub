@@ -25,6 +25,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇺 卢森堡 (Luxembourg) 03
+  server: 158.173.198.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 04
   server: 158.173.198.8
   port: 1270
   udp: true
@@ -35,9 +46,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 04
+- name: 🇱🇺 卢森堡 (Luxembourg) 05
   server: 158.173.198.17
   port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 06
+  server: 158.173.198.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55,6 +77,8 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 02
   - 🇱🇺 卢森堡 (Luxembourg) 03
   - 🇱🇺 卢森堡 (Luxembourg) 04
+  - 🇱🇺 卢森堡 (Luxembourg) 05
+  - 🇱🇺 卢森堡 (Luxembourg) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +88,7 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 02
   - 🇱🇺 卢森堡 (Luxembourg) 03
   - 🇱🇺 卢森堡 (Luxembourg) 04
+  - 🇱🇺 卢森堡 (Luxembourg) 05
+  - 🇱🇺 卢森堡 (Luxembourg) 06
 rules:
 - MATCH,PROXIES
