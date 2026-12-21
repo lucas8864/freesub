@@ -51,13 +51,27 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇹🇯 TJ 04",
+      "server": "186.241.190.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇯 TJ 01",
         "🇹🇯 TJ 02",
-        "🇹🇯 TJ 03"
+        "🇹🇯 TJ 03",
+        "🇹🇯 TJ 04"
       ]
     },
     {
@@ -66,7 +80,8 @@
       "outbounds": [
         "🇹🇯 TJ 01",
         "🇹🇯 TJ 02",
-        "🇹🇯 TJ 03"
+        "🇹🇯 TJ 03",
+        "🇹🇯 TJ 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

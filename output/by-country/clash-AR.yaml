@@ -5,21 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇷 阿根廷 (Argentina) 01
-  server: 89.40.166.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇷 阿根廷 (Argentina) 02
   server: 89.40.166.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇷 阿根廷 (Argentina) 02
+  server: 89.40.166.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇷 阿根廷 (Argentina) 03
-  server: 89.40.166.16
+  server: 149.22.83.129
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇷 阿根廷 (Argentina) 04
+  server: 89.40.166.7
   port: 52014
   udp: true
   type: vless
@@ -31,8 +38,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇦🇷 阿根廷 (Argentina) 04
-  server: 89.40.166.7
+- name: 🇦🇷 阿根廷 (Argentina) 05
+  server: 89.40.166.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇦🇷 阿根廷 (Argentina) 06
+  server: 89.40.166.16
   port: 52014
   udp: true
   type: vless
@@ -53,6 +71,8 @@ proxy-groups:
   - 🇦🇷 阿根廷 (Argentina) 02
   - 🇦🇷 阿根廷 (Argentina) 03
   - 🇦🇷 阿根廷 (Argentina) 04
+  - 🇦🇷 阿根廷 (Argentina) 05
+  - 🇦🇷 阿根廷 (Argentina) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,5 +82,7 @@ proxy-groups:
   - 🇦🇷 阿根廷 (Argentina) 02
   - 🇦🇷 阿根廷 (Argentina) 03
   - 🇦🇷 阿根廷 (Argentina) 04
+  - 🇦🇷 阿根廷 (Argentina) 05
+  - 🇦🇷 阿根廷 (Argentina) 06
 rules:
 - MATCH,PROXIES
