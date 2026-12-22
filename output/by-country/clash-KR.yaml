@@ -12,41 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇷 韩国 (South Korea) 02
-  server: 141.164.37.134
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 03
   server: 141.164.54.56
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 04
-  server: 158.247.233.85
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 05
-  server: 203.227.191.97
-  port: 443
-  udp: true
-  type: vless
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: 48a23b8e56c6a285
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 06
-  server: 141.164.34.105
+- name: 🇰🇷 韩国 (South Korea) 03
+  server: 141.164.37.134
   port: 1270
   udp: true
   type: vmess
@@ -56,8 +29,45 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 07
+- name: 🇰🇷 韩国 (South Korea) 04
+  server: 158.247.233.85
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 05
   server: 141.164.37.134
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 06
+  server: 141.164.34.105
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 07
+  server: 158.247.233.85
   port: 52014
   udp: true
   type: vless
@@ -70,7 +80,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 08
-  server: 141.164.54.56
+  server: 158.247.239.153
   port: 52014
   udp: true
   type: vless
@@ -83,18 +93,15 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 09
-  server: 158.247.233.85
-  port: 11371
+  server: 132.226.226.189
+  port: 50160
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189,kr,kr
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 10
-  server: 158.247.233.85
+  server: 141.164.54.56
   port: 52014
   udp: true
   type: vless
@@ -107,18 +114,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 11
-  server: 158.247.225.206
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 12
-  server: 141.164.34.105
+  server: 158.247.218.240
   port: 52014
   udp: true
   type: vless
@@ -130,9 +126,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 13
+- name: 🇰🇷 韩国 (South Korea) 12
   server: 141.164.54.56
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 13
+  server: 141.164.34.105
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -155,7 +162,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 15
-  server: 141.164.37.134
+  server: 158.247.225.206
   port: 1270
   udp: true
   type: vmess
@@ -166,12 +173,12 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 16
-  server: 132.226.226.189
+  server: 152-69-231-175.liao.kdns.fr
   port: 50160
   udp: true
   type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189,kr,kr
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 'off'
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 17
   server: 152.69.226.63
@@ -182,16 +189,19 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 18
-  server: 152-69-231-175.liao.kdns.fr
-  port: 50160
+  server: 203.227.191.97
+  port: 443
   udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 'off'
-  skip-cert-verify: true
+  type: vless
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

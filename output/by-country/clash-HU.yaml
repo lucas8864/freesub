@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇺 匈牙利 (Hungary) 01
-  server: 87.229.35.8
+  server: 87.229.35.17
   port: 1270
   udp: true
   type: vmess
@@ -28,17 +28,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇭🇺 匈牙利 (Hungary) 03
-  server: 212.11.29.35
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +35,6 @@ proxy-groups:
   - AUTO
   - 🇭🇺 匈牙利 (Hungary) 01
   - 🇭🇺 匈牙利 (Hungary) 02
-  - 🇭🇺 匈牙利 (Hungary) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +42,5 @@ proxy-groups:
   proxies:
   - 🇭🇺 匈牙利 (Hungary) 01
   - 🇭🇺 匈牙利 (Hungary) 02
-  - 🇭🇺 匈牙利 (Hungary) 03
 rules:
 - MATCH,PROXIES
