@@ -22,8 +22,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03",
-      "server": "136.176.200.6",
-      "server_port": 11371,
+      "server": "136.176.200.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -35,8 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04",
-      "server": "136.176.200.17",
-      "server_port": 1270,
+      "server": "136.176.200.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -59,8 +59,20 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 06",
+      "server": "103.115.109.49",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525f0%2525259f%25252587%252525a8%252525f0%2525259f%25252587%252525b3",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07",
       "server": "136.176.200.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -80,29 +92,6 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07",
-      "server": "vpn-tw-002.fastervpn.world",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "127.0.0.1",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08",
-      "server": "156.245.236.104",
-      "server_port": 59317,
-      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
-      "transport": {
-        "type": "ws",
-        "path": "/adac6223"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -113,8 +102,7 @@
         "🇹🇼 中国台湾 (Taiwan) 04",
         "🇹🇼 中国台湾 (Taiwan) 05",
         "🇹🇼 中国台湾 (Taiwan) 06",
-        "🇹🇼 中国台湾 (Taiwan) 07",
-        "🇹🇼 中国台湾 (Taiwan) 08"
+        "🇹🇼 中国台湾 (Taiwan) 07"
       ]
     },
     {
@@ -127,8 +115,7 @@
         "🇹🇼 中国台湾 (Taiwan) 04",
         "🇹🇼 中国台湾 (Taiwan) 05",
         "🇹🇼 中国台湾 (Taiwan) 06",
-        "🇹🇼 中国台湾 (Taiwan) 07",
-        "🇹🇼 中国台湾 (Taiwan) 08"
+        "🇹🇼 中国台湾 (Taiwan) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -20,70 +20,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 03",
-      "server": "144.31.171.12",
-      "server_port": 443,
-      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 04",
-      "server": "178.95.224.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 05",
-      "server": "84.20.4.84",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 06",
-      "server": "82.24.154.10",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "c739cet.pl6.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
-          "short_id": "4fe1be6dc5eb3a59"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 07",
       "server": "178.95.224.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -96,8 +34,29 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 08",
-      "server": "82.41.162.15",
+      "tag": "🇵🇱 波兰 (Poland) 04",
+      "server": "178.95.224.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 05",
+      "server": "82.24.154.9",
       "server_port": 443,
       "uuid": "2fd63417-41cd-49a4-837f-19b897ac218f",
       "tls": {
@@ -115,6 +74,37 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇵🇱 波兰 (Poland) 06",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "9a08e96f-d240-4464-aa11-9303fe9af3bf",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 07",
+      "server": "144.31.171.20",
+      "server_port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -125,8 +115,7 @@
         "🇵🇱 波兰 (Poland) 04",
         "🇵🇱 波兰 (Poland) 05",
         "🇵🇱 波兰 (Poland) 06",
-        "🇵🇱 波兰 (Poland) 07",
-        "🇵🇱 波兰 (Poland) 08"
+        "🇵🇱 波兰 (Poland) 07"
       ]
     },
     {
@@ -139,8 +128,7 @@
         "🇵🇱 波兰 (Poland) 04",
         "🇵🇱 波兰 (Poland) 05",
         "🇵🇱 波兰 (Poland) 06",
-        "🇵🇱 波兰 (Poland) 07",
-        "🇵🇱 波兰 (Poland) 08"
+        "🇵🇱 波兰 (Poland) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

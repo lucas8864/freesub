@@ -19,8 +19,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 03
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -30,8 +30,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04
-  server: 136.176.200.17
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -52,6 +52,14 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 06
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525f0%2525259f%25252587%252525a8%252525f0%2525259f%25252587%252525b3
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 07
   server: 136.176.200.7
   port: 52014
   udp: true
@@ -64,23 +72,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇼 中国台湾 (Taiwan) 07
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 08
-  server: 156.245.236.104
-  port: 59317
-  udp: true
-  type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,7 +84,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 05
   - 🇹🇼 中国台湾 (Taiwan) 06
   - 🇹🇼 中国台湾 (Taiwan) 07
-  - 🇹🇼 中国台湾 (Taiwan) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,6 +96,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 05
   - 🇹🇼 中国台湾 (Taiwan) 06
   - 🇹🇼 中国台湾 (Taiwan) 07
-  - 🇹🇼 中国台湾 (Taiwan) 08
 rules:
 - MATCH,PROXIES
