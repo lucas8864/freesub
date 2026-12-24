@@ -23,7 +23,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇬 埃及 (Egypt) 03
-  server: 87.83.235.15
+  server: 87.83.235.6
   port: 11371
   udp: true
   type: vmess
@@ -44,6 +44,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇪🇬 埃及 (Egypt) 05
+  server: 87.83.235.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +64,7 @@ proxy-groups:
   - 🇪🇬 埃及 (Egypt) 02
   - 🇪🇬 埃及 (Egypt) 03
   - 🇪🇬 埃及 (Egypt) 04
+  - 🇪🇬 埃及 (Egypt) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,5 +74,6 @@ proxy-groups:
   - 🇪🇬 埃及 (Egypt) 02
   - 🇪🇬 埃及 (Egypt) 03
   - 🇪🇬 埃及 (Egypt) 04
+  - 🇪🇬 埃及 (Egypt) 05
 rules:
 - MATCH,PROXIES

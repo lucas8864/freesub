@@ -19,13 +19,16 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03
-  server: 152.175.12.244
-  port: 55619
+  server: 95.174.68.188
+  port: 14430
   udp: true
-  type: trojan
-  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 proxy-groups:
 - name: PROXIES
   type: select

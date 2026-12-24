@@ -32,6 +32,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇲🇩 摩尔多瓦 (Moldova) 04
+  server: 158.173.196.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 05
   server: 158.173.196.79
   port: 11371
   udp: true
@@ -42,7 +53,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 05
+- name: 🇲🇩 摩尔多瓦 (Moldova) 06
   server: 158.173.196.70
   port: 11371
   udp: true
@@ -63,6 +74,7 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 03
   - 🇲🇩 摩尔多瓦 (Moldova) 04
   - 🇲🇩 摩尔多瓦 (Moldova) 05
+  - 🇲🇩 摩尔多瓦 (Moldova) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,5 +85,6 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 03
   - 🇲🇩 摩尔多瓦 (Moldova) 04
   - 🇲🇩 摩尔多瓦 (Moldova) 05
+  - 🇲🇩 摩尔多瓦 (Moldova) 06
 rules:
 - MATCH,PROXIES
