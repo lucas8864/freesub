@@ -4,34 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 01",
-      "server": "82.110.49.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 02",
-      "server": "82.110.49.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 03",
+      "tag": "🇹🇭 泰国 (Thailand) 01",
       "server": "82.110.49.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -51,29 +25,34 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 04",
-      "server": "82.110.49.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 02",
+      "server": "82.110.49.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 03",
+      "server": "82.110.49.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 05",
+      "tag": "🇹🇭 泰国 (Thailand) 04",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
       "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
@@ -82,6 +61,26 @@
         "path": "/ggf",
         "headers": {
           "Host": "dz1wsoabehhmc.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 05",
+      "server": "119.59.98.52",
+      "server_port": 443,
+      "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A",
+          "short_id": "a6d88500078b6e0e"
         }
       }
     },
@@ -100,6 +99,20 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 07",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "transport": {
+        "type": "ws",
+        "path": "/yay",
+        "headers": {
+          "Host": "d37bawnvqx75hf.cloudfront.net"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -109,7 +122,8 @@
         "🇹🇭 泰国 (Thailand) 03",
         "🇹🇭 泰国 (Thailand) 04",
         "🇹🇭 泰国 (Thailand) 05",
-        "🇹🇭 泰国 (Thailand) 06"
+        "🇹🇭 泰国 (Thailand) 06",
+        "🇹🇭 泰国 (Thailand) 07"
       ]
     },
     {
@@ -121,7 +135,8 @@
         "🇹🇭 泰国 (Thailand) 03",
         "🇹🇭 泰国 (Thailand) 04",
         "🇹🇭 泰国 (Thailand) 05",
-        "🇹🇭 泰国 (Thailand) 06"
+        "🇹🇭 泰国 (Thailand) 06",
+        "🇹🇭 泰国 (Thailand) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
