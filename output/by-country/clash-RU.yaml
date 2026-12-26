@@ -5,42 +5,62 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
+  server: 136.176.124.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇷🇺 俄罗斯 (Russia) 02
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 (Russia) 02
-  server: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 03
+  server: 91.215.42.128
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: cdn.playremote.stream
+  servername: cdn.dobrotogether.fun
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 03
-  server: 185.178.208.167
+      Host: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 (Russia) 04
+  server: 81.163.22.114
   port: 443
   udp: true
   type: vless
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: trx.tools
+  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
   skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
+  client-fingerprint: ios
+- name: 🇷🇺 俄罗斯 (Russia) 05
+  server: 72.56.38.83
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8
+  servername: absolute-disaster.org
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +69,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01
   - 🇷🇺 俄罗斯 (Russia) 02
   - 🇷🇺 俄罗斯 (Russia) 03
+  - 🇷🇺 俄罗斯 (Russia) 04
+  - 🇷🇺 俄罗斯 (Russia) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +79,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01
   - 🇷🇺 俄罗斯 (Russia) 02
   - 🇷🇺 俄罗斯 (Russia) 03
+  - 🇷🇺 俄罗斯 (Russia) 04
+  - 🇷🇺 俄罗斯 (Russia) 05
 rules:
 - MATCH,PROXIES

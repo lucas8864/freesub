@@ -4,28 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇪 秘鲁 (Peru) 01
-  server: 82.47.13.17
-  port: 1270
+- name: 🇧🇬 保加利亚 (Bulgaria) 01 (家宽)
+  server: 187.54.4.240
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
+  type: hysteria2
+  password: 8045f409-8bee-4719-9ca0-724d851628a3
+  sni: bg-hy2.static-s3.org
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇪 秘鲁 (Peru) 01
+  - 🇧🇬 保加利亚 (Bulgaria) 01 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇪 秘鲁 (Peru) 01
+  - 🇧🇬 保加利亚 (Bulgaria) 01 (家宽)
 rules:
 - MATCH,PROXIES

@@ -4,8 +4,47 @@
   },
   "outbounds": [
     {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 01 (家宽)",
+      "server": "126.25.69.241",
+      "server_port": 2082,
+      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 (家宽)",
+      "server": "187.54.4.240",
+      "server_port": 443,
+      "password": "8045f409-8bee-4719-9ca0-724d851628a3",
+      "tls": {
+        "enabled": true,
+        "server_name": "bg-hy2.static-s3.org",
+        "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽)",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 01 (家宽)",
+      "tag": "🇻🇳 越南 (Vietnam) 04 (家宽)",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -16,14 +55,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01 (家宽)"
+        "🇯🇵 日本 (Japan) 01 (家宽)",
+        "🇧🇬 保加利亚 (Bulgaria) 02 (家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽)",
+        "🇻🇳 越南 (Vietnam) 04 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01 (家宽)"
+        "🇯🇵 日本 (Japan) 01 (家宽)",
+        "🇧🇬 保加利亚 (Bulgaria) 02 (家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽)",
+        "🇻🇳 越南 (Vietnam) 04 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

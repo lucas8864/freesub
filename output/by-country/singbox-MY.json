@@ -12,18 +12,58 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02",
+      "server": "151.244.14.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 03",
+      "server": "151.244.14.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 04",
+      "server": "151.244.14.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 马来西亚 (Malaysia) 01"
+        "🇲🇾 马来西亚 (Malaysia) 01",
+        "🇲🇾 马来西亚 (Malaysia) 02",
+        "🇲🇾 马来西亚 (Malaysia) 03",
+        "🇲🇾 马来西亚 (Malaysia) 04"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 马来西亚 (Malaysia) 01"
+        "🇲🇾 马来西亚 (Malaysia) 01",
+        "🇲🇾 马来西亚 (Malaysia) 02",
+        "🇲🇾 马来西亚 (Malaysia) 03",
+        "🇲🇾 马来西亚 (Malaysia) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
