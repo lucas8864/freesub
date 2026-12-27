@@ -5,20 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 84.20.4.84
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇱 波兰 (Poland) 02
   server: 178.95.224.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 波兰 (Poland) 02
+  server: 84.20.4.84
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇱 波兰 (Poland) 03
+  server: 144.31.2.26
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0ddc8954-b7ea-4f61-8a4e-56d6341fcd41
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As
+  servername: gmb2.khinikadze.com
+  client-fingerprint: qq
+- name: 🇵🇱 波兰 (Poland) 04
   server: 178.95.224.6
   port: 11371
   udp: true
@@ -29,20 +41,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 04
-  server: 54.37.131.126
-  port: 80
-  udp: true
-  type: vmess
-  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
 - name: 🇵🇱 波兰 (Poland) 05
+  server: 109.66.98.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  tls: true
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: 3fa7061ba75a8305
+  servername: 6bab49t.pl4.fernpath.top
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 06
   server: 178.95.224.8
   port: 1270
   udp: true
@@ -53,21 +64,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 06
-  server: 188.132.174.143
+- name: 🇵🇱 波兰 (Poland) 07
+  server: c739cet.pl6.hopnode.icu
   port: 443
   udp: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
-  servername: dc56f0g.pl6.hopnode.icu
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f285e2f0f29d
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -79,6 +88,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04
   - 🇵🇱 波兰 (Poland) 05
   - 🇵🇱 波兰 (Poland) 06
+  - 🇵🇱 波兰 (Poland) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -90,5 +100,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04
   - 🇵🇱 波兰 (Poland) 05
   - 🇵🇱 波兰 (Poland) 06
+  - 🇵🇱 波兰 (Poland) 07
 rules:
 - MATCH,PROXIES

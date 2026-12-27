@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01
-  server: 152.233.3.33
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇾 马来西亚 (Malaysia) 02
   server: 151.244.14.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇾 马来西亚 (Malaysia) 03
+- name: 🇲🇾 马来西亚 (Malaysia) 02
   server: 151.244.14.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇾 马来西亚 (Malaysia) 03
+  server: 152.233.3.33
   port: 19999
   udp: true
   type: ss
@@ -37,6 +37,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇾 马来西亚 (Malaysia) 05
+  server: 209.92.170.222
+  port: 443
+  udp: true
+  type: vless
+  uuid: ed7aa612-07d5-42e6-b578-c229aac1585c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw
+    short-id: 5bd51b0f5942e2ed
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇲🇾 马来西亚 (Malaysia) 06
   server: 151.244.14.8
   port: 1270
   udp: true
@@ -47,7 +60,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇾 马来西亚 (Malaysia) 06
+- name: 🇲🇾 马来西亚 (Malaysia) 07
   server: 151.244.14.17
   port: 1270
   udp: true
@@ -69,6 +82,7 @@ proxy-groups:
   - 🇲🇾 马来西亚 (Malaysia) 04
   - 🇲🇾 马来西亚 (Malaysia) 05
   - 🇲🇾 马来西亚 (Malaysia) 06
+  - 🇲🇾 马来西亚 (Malaysia) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -80,5 +94,6 @@ proxy-groups:
   - 🇲🇾 马来西亚 (Malaysia) 04
   - 🇲🇾 马来西亚 (Malaysia) 05
   - 🇲🇾 马来西亚 (Malaysia) 06
+  - 🇲🇾 马来西亚 (Malaysia) 07
 rules:
 - MATCH,PROXIES

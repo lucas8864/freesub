@@ -29,31 +29,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 04
-  server: bg.puflino.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
-  tls: true
-  servername: bg.guildharbor.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇹🇷 土耳其 (Turkey) 05
-  server: 104.17.148.22
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
-  tls: true
-  servername: tr63.msi-tech.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tr63.msi-tech.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,8 +37,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01
   - 🇹🇷 土耳其 (Turkey) 02
   - 🇹🇷 土耳其 (Turkey) 03
-  - 🇹🇷 土耳其 (Turkey) 04
-  - 🇹🇷 土耳其 (Turkey) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,7 +45,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01
   - 🇹🇷 土耳其 (Turkey) 02
   - 🇹🇷 土耳其 (Turkey) 03
-  - 🇹🇷 土耳其 (Turkey) 04
-  - 🇹🇷 土耳其 (Turkey) 05
 rules:
 - MATCH,PROXIES

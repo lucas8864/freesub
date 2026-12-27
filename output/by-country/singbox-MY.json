@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01",
-      "server": "152.233.3.33",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 02",
       "server": "151.244.14.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,8 +13,16 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 03",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02",
       "server": "151.244.14.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 03",
+      "server": "152.233.3.33",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -41,8 +41,29 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇲🇾 马来西亚 (Malaysia) 05",
+      "server": "209.92.170.222",
+      "server_port": 443,
+      "uuid": "ed7aa612-07d5-42e6-b578-c229aac1585c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw",
+          "short_id": "5bd51b0f5942e2ed"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 06",
       "server": "151.244.14.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -55,7 +76,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 06",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 07",
       "server": "151.244.14.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -76,7 +97,8 @@
         "🇲🇾 马来西亚 (Malaysia) 03",
         "🇲🇾 马来西亚 (Malaysia) 04",
         "🇲🇾 马来西亚 (Malaysia) 05",
-        "🇲🇾 马来西亚 (Malaysia) 06"
+        "🇲🇾 马来西亚 (Malaysia) 06",
+        "🇲🇾 马来西亚 (Malaysia) 07"
       ]
     },
     {
@@ -88,7 +110,8 @@
         "🇲🇾 马来西亚 (Malaysia) 03",
         "🇲🇾 马来西亚 (Malaysia) 04",
         "🇲🇾 马来西亚 (Malaysia) 05",
-        "🇲🇾 马来西亚 (Malaysia) 06"
+        "🇲🇾 马来西亚 (Malaysia) 06",
+        "🇲🇾 马来西亚 (Malaysia) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

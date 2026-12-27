@@ -5,20 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 菲律宾 (Philippines) 01
-  server: 217.119.143.20
-  port: 19999
+  server: 217.119.143.17
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇵🇭 菲律宾 (Philippines) 02
-  server: 217.119.143.11
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇭 菲律宾 (Philippines) 03
   server: 217.119.143.9
   port: 52014
   udp: true
@@ -31,7 +28,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇵🇭 菲律宾 (Philippines) 04
+- name: 🇵🇭 菲律宾 (Philippines) 03
   server: 217.119.143.18
   port: 52014
   udp: true
@@ -44,18 +41,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇵🇭 菲律宾 (Philippines) 05
-  server: 217.119.143.10
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇭 菲律宾 (Philippines) 06
+- name: 🇵🇭 菲律宾 (Philippines) 04
   server: 217.119.143.8
   port: 11371
   udp: true
@@ -66,9 +52,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇭 菲律宾 (Philippines) 07
-  server: 217.119.143.17
-  port: 11371
+- name: 🇵🇭 菲律宾 (Philippines) 05
+  server: 217.119.143.10
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -87,8 +73,6 @@ proxy-groups:
   - 🇵🇭 菲律宾 (Philippines) 03
   - 🇵🇭 菲律宾 (Philippines) 04
   - 🇵🇭 菲律宾 (Philippines) 05
-  - 🇵🇭 菲律宾 (Philippines) 06
-  - 🇵🇭 菲律宾 (Philippines) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -99,7 +83,5 @@ proxy-groups:
   - 🇵🇭 菲律宾 (Philippines) 03
   - 🇵🇭 菲律宾 (Philippines) 04
   - 🇵🇭 菲律宾 (Philippines) 05
-  - 🇵🇭 菲律宾 (Philippines) 06
-  - 🇵🇭 菲律宾 (Philippines) 07
 rules:
 - MATCH,PROXIES
