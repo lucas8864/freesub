@@ -14,8 +14,8 @@
     {
       "type": "vmess",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 02",
-      "server": "158.173.197.15",
-      "server_port": 11371,
+      "server": "158.173.197.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -27,8 +27,8 @@
     {
       "type": "vmess",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 03",
-      "server": "158.173.197.17",
-      "server_port": 1270,
+      "server": "158.173.197.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -38,13 +38,56 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04",
+      "server": "2.27.243.120",
+      "server_port": 443,
+      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
+      "tls": {
+        "enabled": true,
+        "server_name": "germanyhetz.onlineblog.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 05",
+      "server": "652d3et.ee5.h1clayd.shop",
+      "server_port": 443,
+      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "652d3et.ee5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk",
+          "short_id": "4d74686c4207cc92"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇪 爱沙尼亚 (Estonia) 01",
         "🇪🇪 爱沙尼亚 (Estonia) 02",
-        "🇪🇪 爱沙尼亚 (Estonia) 03"
+        "🇪🇪 爱沙尼亚 (Estonia) 03",
+        "🇪🇪 爱沙尼亚 (Estonia) 04",
+        "🇪🇪 爱沙尼亚 (Estonia) 05"
       ]
     },
     {
@@ -53,7 +96,9 @@
       "outbounds": [
         "🇪🇪 爱沙尼亚 (Estonia) 01",
         "🇪🇪 爱沙尼亚 (Estonia) 02",
-        "🇪🇪 爱沙尼亚 (Estonia) 03"
+        "🇪🇪 爱沙尼亚 (Estonia) 03",
+        "🇪🇪 爱沙尼亚 (Estonia) 04",
+        "🇪🇪 爱沙尼亚 (Estonia) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

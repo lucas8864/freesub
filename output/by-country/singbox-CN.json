@@ -4,15 +4,14 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 01 (家宽)",
-      "server": "187.54.4.240",
-      "server_port": 443,
-      "password": "8045f409-8bee-4719-9ca0-724d851628a3",
-      "tls": {
-        "enabled": true,
-        "server_name": "bg-hy2.static-s3.org",
-        "insecure": false
+      "type": "vmess",
+      "tag": "🇨🇳 CN 01",
+      "server": "120.48.133.162",
+      "server_port": 10086,
+      "uuid": "6ff08aee-7083-4ba1-a454-4555cde8dc18",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
       }
     },
     {
@@ -20,14 +19,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇬 保加利亚 (Bulgaria) 01 (家宽)"
+        "🇨🇳 CN 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇬 保加利亚 (Bulgaria) 01 (家宽)"
+        "🇨🇳 CN 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
