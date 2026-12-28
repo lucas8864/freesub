@@ -23,27 +23,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇷🇴 罗马尼亚 (Romania) 03
-  server: 172.111.130.8
-  port: 1270
+  server: 85.90.196.146
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 (Romania) 04
-  server: 172.111.130.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
+    short-id: 01312a10bde874ca
+  servername: www.ubuntu.com
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,7 +43,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 01
   - 🇷🇴 罗马尼亚 (Romania) 02
   - 🇷🇴 罗马尼亚 (Romania) 03
-  - 🇷🇴 罗马尼亚 (Romania) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,6 +51,5 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 01
   - 🇷🇴 罗马尼亚 (Romania) 02
   - 🇷🇴 罗马尼亚 (Romania) 03
-  - 🇷🇴 罗马尼亚 (Romania) 04
 rules:
 - MATCH,PROXIES

@@ -5,6 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇯 TJ 01
+  server: 186.241.190.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇯 TJ 02
+  server: 186.241.190.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇯 TJ 03
   server: 186.241.190.15
   port: 11371
   udp: true
@@ -15,7 +33,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 02
+- name: 🇹🇯 TJ 04
   server: 186.241.190.17
   port: 1270
   udp: true
@@ -26,7 +44,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 03
+- name: 🇹🇯 TJ 05
   server: 186.241.190.8
   port: 1270
   udp: true
@@ -45,6 +63,8 @@ proxy-groups:
   - 🇹🇯 TJ 01
   - 🇹🇯 TJ 02
   - 🇹🇯 TJ 03
+  - 🇹🇯 TJ 04
+  - 🇹🇯 TJ 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -53,5 +73,7 @@ proxy-groups:
   - 🇹🇯 TJ 01
   - 🇹🇯 TJ 02
   - 🇹🇯 TJ 03
+  - 🇹🇯 TJ 04
+  - 🇹🇯 TJ 05
 rules:
 - MATCH,PROXIES
