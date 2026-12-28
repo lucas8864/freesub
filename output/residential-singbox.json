@@ -16,8 +16,23 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 02 (家宽)",
+      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽)",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -25,7 +40,7 @@
     },
     {
       "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽)",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽)",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -41,8 +56,9 @@
       "outbounds": [
         "auto",
         "🇯🇵 日本 (Japan) 01 (家宽)",
-        "🇻🇳 越南 (Vietnam) 02 (家宽)",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽)"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+        "🇻🇳 越南 (Vietnam) 03 (家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽)"
       ]
     },
     {
@@ -50,8 +66,9 @@
       "tag": "auto",
       "outbounds": [
         "🇯🇵 日本 (Japan) 01 (家宽)",
-        "🇻🇳 越南 (Vietnam) 02 (家宽)",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽)"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+        "🇻🇳 越南 (Vietnam) 03 (家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

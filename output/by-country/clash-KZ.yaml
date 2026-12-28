@@ -12,19 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
-  server: 136.176.125.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
   server: 136.176.125.6
   port: 11371
   udp: true
@@ -35,7 +22,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
   server: 136.176.125.8
   port: 1270
   udp: true
@@ -46,7 +33,31 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
+  server: 2.27.130.64
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
+    short-id: 86b80f1e713a33ad
+  servername: kz.pink-service.ru
+  client-fingerprint: chrome
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06
   server: 5.180.52.135
   port: 443
   udp: true
@@ -67,6 +78,7 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,5 +89,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06
 rules:
 - MATCH,PROXIES
