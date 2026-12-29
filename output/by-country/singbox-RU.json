@@ -12,8 +12,21 @@
       "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇷🇺 俄罗斯 (Russia) 02",
+      "server": "136.176.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03",
       "server": "136.176.124.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,13 +34,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03",
-      "server": "95.129.236.176",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04",
+      "server": "91.215.42.128",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.playremote.stream",
+        "server_name": "cdn.dobrotogether.fun",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -41,23 +54,7 @@
         "type": "ws",
         "path": "/session-ws",
         "headers": {
-          "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04",
-      "server": "81.163.22.114",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
+          "Host": "cdn.dobrotogether.fun"
         }
       }
     },

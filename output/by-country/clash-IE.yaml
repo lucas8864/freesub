@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01
-  server: 151.245.149.17
-  port: 1270
+  server: 151.245.149.18
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 02
   server: 149.33.28.231
   port: 443
@@ -29,7 +25,7 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇮🇪 爱尔兰 (Ireland) 03
-  server: aws23-5f99.ir-learn.com
+  server: 34.255.236.200
   port: 443
   udp: true
   type: vless
@@ -41,6 +37,8 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 爱尔兰 (Ireland) 04
   server: 63.33.112.153
   port: 443
@@ -55,7 +53,7 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
 - name: 🇮🇪 爱尔兰 (Ireland) 05
-  server: 151.245.149.8
+  server: 151.245.149.17
   port: 1270
   udp: true
   type: vmess
