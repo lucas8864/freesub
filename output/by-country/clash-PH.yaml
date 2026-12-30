@@ -12,12 +12,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇭 菲律宾 (Philippines) 02
-  server: 217.119.143.20
-  port: 19999
+  server: 217.119.143.9
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇵🇭 菲律宾 (Philippines) 03
   server: 217.119.143.18
   port: 52014
@@ -32,20 +38,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇵🇭 菲律宾 (Philippines) 04
-  server: 217.119.143.9
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇵🇭 菲律宾 (Philippines) 05
-  server: 217.119.143.8
+  server: 217.119.143.17
   port: 11371
   udp: true
   type: vmess
@@ -55,7 +48,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇭 菲律宾 (Philippines) 06
+- name: 🇵🇭 菲律宾 (Philippines) 05
   server: 217.119.143.10
   port: 1270
   udp: true
@@ -66,8 +59,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇭 菲律宾 (Philippines) 07
-  server: 217.119.143.17
+- name: 🇵🇭 菲律宾 (Philippines) 06
+  server: 217.119.143.8
   port: 11371
   udp: true
   type: vmess
@@ -88,7 +81,6 @@ proxy-groups:
   - 🇵🇭 菲律宾 (Philippines) 04
   - 🇵🇭 菲律宾 (Philippines) 05
   - 🇵🇭 菲律宾 (Philippines) 06
-  - 🇵🇭 菲律宾 (Philippines) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -100,6 +92,5 @@ proxy-groups:
   - 🇵🇭 菲律宾 (Philippines) 04
   - 🇵🇭 菲律宾 (Philippines) 05
   - 🇵🇭 菲律宾 (Philippines) 06
-  - 🇵🇭 菲律宾 (Philippines) 07
 rules:
 - MATCH,PROXIES

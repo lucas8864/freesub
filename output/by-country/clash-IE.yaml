@@ -62,7 +62,7 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
 - name: 🇮🇪 爱尔兰 (Ireland) 06
-  server: 34.255.236.200
+  server: aws23-5f99.ir-learn.com
   port: 443
   udp: true
   type: vless
@@ -74,6 +74,20 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+- name: 🇮🇪 爱尔兰 (Ireland) 07
+  server: 34.255.236.200
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  tls: true
+  servername: aws23-5f99.ir-learn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: aws23-5f99.ir-learn.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -85,6 +99,7 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 04
   - 🇮🇪 爱尔兰 (Ireland) 05
   - 🇮🇪 爱尔兰 (Ireland) 06
+  - 🇮🇪 爱尔兰 (Ireland) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,5 +111,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 04
   - 🇮🇪 爱尔兰 (Ireland) 05
   - 🇮🇪 爱尔兰 (Ireland) 06
+  - 🇮🇪 爱尔兰 (Ireland) 07
 rules:
 - MATCH,PROXIES

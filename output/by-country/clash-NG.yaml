@@ -30,14 +30,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇬 尼日利亚 (Nigeria) 04
-  server: 103.97.91.17
-  port: 2443
-  udp: true
-  type: hysteria2
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: la.freeguard.org
-  skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 (Nigeria) 05
   server: 31.57.98.15
   port: 11371
   udp: true
@@ -47,6 +39,14 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇬 尼日利亚 (Nigeria) 05
+  server: 103.97.91.17
+  port: 2443
+  udp: true
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: la.freeguard.org
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
