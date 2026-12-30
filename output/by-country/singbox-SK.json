@@ -4,12 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 01",
-      "server": "178.83.150.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "178.83.150.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
@@ -27,19 +32,6 @@
     {
       "type": "vmess",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 03",
-      "server": "178.83.150.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇰 斯洛伐克 (Slovakia) 04",
       "server": "178.83.150.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -57,8 +49,7 @@
         "auto",
         "🇸🇰 斯洛伐克 (Slovakia) 01",
         "🇸🇰 斯洛伐克 (Slovakia) 02",
-        "🇸🇰 斯洛伐克 (Slovakia) 03",
-        "🇸🇰 斯洛伐克 (Slovakia) 04"
+        "🇸🇰 斯洛伐克 (Slovakia) 03"
       ]
     },
     {
@@ -67,8 +58,7 @@
       "outbounds": [
         "🇸🇰 斯洛伐克 (Slovakia) 01",
         "🇸🇰 斯洛伐克 (Slovakia) 02",
-        "🇸🇰 斯洛伐克 (Slovakia) 03",
-        "🇸🇰 斯洛伐克 (Slovakia) 04"
+        "🇸🇰 斯洛伐克 (Slovakia) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
