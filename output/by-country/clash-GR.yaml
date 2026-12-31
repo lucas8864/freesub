@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇷 希腊 (Greece) 01
-  server: 85.90.197.220
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
-    short-id: 94acb54627612d43
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇷 希腊 (Greece) 02
   server: 82.47.179.24
   port: 11371
   udp: true
@@ -28,7 +15,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇷 希腊 (Greece) 03
+- name: 🇬🇷 希腊 (Greece) 02
   server: 82.47.179.17
   port: 1270
   udp: true
@@ -46,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇬🇷 希腊 (Greece) 01
   - 🇬🇷 希腊 (Greece) 02
-  - 🇬🇷 希腊 (Greece) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇬🇷 希腊 (Greece) 01
   - 🇬🇷 希腊 (Greece) 02
-  - 🇬🇷 希腊 (Greece) 03
 rules:
 - MATCH,PROXIES

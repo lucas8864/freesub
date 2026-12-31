@@ -5,29 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 奥地利 (Austria) 01
-  server: 82.110.60.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 02
   server: 154.47.19.45
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 03
-  server: 154.47.19.38
+- name: 🇦🇹 奥地利 (Austria) 02
+  server: 82.110.60.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇹 奥地利 (Austria) 03
+  server: 82.110.60.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 04
-  server: 154.47.19.226
-  port: 11371
+  server: 95.177.87.58
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,7 +41,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 05
-  server: 82.110.60.44
+  server: 82.110.60.26
   port: 1270
   udp: true
   type: vmess
@@ -59,17 +63,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 07
-  server: 82.110.60.105
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 08
   server: 95.177.87.46
   port: 1270
   udp: true
@@ -80,9 +73,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇦🇹 奥地利 (Austria) 08
+  server: 82.110.60.105
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 09
-  server: 82.110.60.26
-  port: 1270
+  server: 82.110.60.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -103,8 +107,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 11
-  server: 31.77.117.17
-  port: 1270
+  server: 154.47.19.226
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -114,21 +118,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 12
-  server: 154.47.19.26
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇦🇹 奥地利 (Austria) 13
-  server: 82.110.60.6
-  port: 11371
+  server: 31.77.117.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -154,7 +145,6 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 10
   - 🇦🇹 奥地利 (Austria) 11
   - 🇦🇹 奥地利 (Austria) 12
-  - 🇦🇹 奥地利 (Austria) 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -172,6 +162,5 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 10
   - 🇦🇹 奥地利 (Austria) 11
   - 🇦🇹 奥地利 (Austria) 12
-  - 🇦🇹 奥地利 (Austria) 13
 rules:
 - MATCH,PROXIES

@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01
-  server: 151.245.149.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇪 爱尔兰 (Ireland) 02
   server: 149.33.28.231
   port: 443
   udp: true
@@ -24,8 +17,19 @@ proxies:
     short-id: 6a6680c01e3f601a
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇮🇪 爱尔兰 (Ireland) 03
+- name: 🇮🇪 爱尔兰 (Ireland) 02
   server: 151.245.149.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 03
+  server: 151.245.149.8
   port: 1270
   udp: true
   type: vmess
@@ -44,11 +48,23 @@ proxies:
   tls: true
   servername: aws95-03d6.ir-learn.com
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
 - name: 🇮🇪 爱尔兰 (Ireland) 05
+  server: 34.255.236.200
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  tls: true
+  servername: aws23-5f99.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+- name: 🇮🇪 爱尔兰 (Ireland) 06
   server: 51.24.252.205
   port: 443
   udp: true
@@ -61,33 +77,6 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-- name: 🇮🇪 爱尔兰 (Ireland) 06
-  server: aws23-5f99.ir-learn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  tls: true
-  servername: aws23-5f99.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-- name: 🇮🇪 爱尔兰 (Ireland) 07
-  server: 34.255.236.200
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  tls: true
-  servername: aws23-5f99.ir-learn.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
-      Host: aws23-5f99.ir-learn.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -99,7 +88,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 04
   - 🇮🇪 爱尔兰 (Ireland) 05
   - 🇮🇪 爱尔兰 (Ireland) 06
-  - 🇮🇪 爱尔兰 (Ireland) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -111,6 +99,5 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 04
   - 🇮🇪 爱尔兰 (Ireland) 05
   - 🇮🇪 爱尔兰 (Ireland) 06
-  - 🇮🇪 爱尔兰 (Ireland) 07
 rules:
 - MATCH,PROXIES
