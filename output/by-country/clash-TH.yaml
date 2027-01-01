@@ -18,8 +18,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 02
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -40,9 +40,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇹🇭 泰国 (Thailand) 04
-  server: 82.110.49.15
+  server: 82.110.49.6
   port: 11371
   udp: true
   type: vmess
@@ -53,8 +53,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05
-  server: 82.110.49.6
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -75,18 +75,7 @@ proxies:
     public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
     short-id: 4cb9141a44121f49
   servername: www.ubuntu.com
-  client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 07
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,7 +87,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 04
   - 🇹🇭 泰国 (Thailand) 05
   - 🇹🇭 泰国 (Thailand) 06
-  - 🇹🇭 泰国 (Thailand) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -110,6 +98,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 04
   - 🇹🇭 泰国 (Thailand) 05
   - 🇹🇭 泰国 (Thailand) 06
-  - 🇹🇭 泰国 (Thailand) 07
 rules:
 - MATCH,PROXIES

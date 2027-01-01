@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇲 TM 02
-  server: 212.60.154.17
+  server: 212.60.154.8
   port: 1270
   udp: true
   type: vmess
@@ -34,20 +34,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇲 TM 04
-  server: 212.60.154.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇲 TM 05
-  server: 212.60.154.8
+  server: 212.60.154.17
   port: 1270
   udp: true
   type: vmess
@@ -66,7 +53,6 @@ proxy-groups:
   - 🇹🇲 TM 02
   - 🇹🇲 TM 03
   - 🇹🇲 TM 04
-  - 🇹🇲 TM 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -76,6 +62,5 @@ proxy-groups:
   - 🇹🇲 TM 02
   - 🇹🇲 TM 03
   - 🇹🇲 TM 04
-  - 🇹🇲 TM 05
 rules:
 - MATCH,PROXIES

@@ -14,19 +14,6 @@
     {
       "type": "vmess",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 02",
-      "server": "82.22.99.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 03",
       "server": "82.22.99.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -38,29 +25,21 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04",
-      "server": "195.123.226.21",
-      "server_port": 443,
-      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 03",
+      "server": "82.22.99.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
-          "short_id": "77bb0d07bddbc832"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vmess",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 05",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 04",
       "server": "82.22.99.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -73,15 +52,36 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 06",
-      "server": "82.22.99.8",
-      "server_port": 1270,
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 05",
+      "server": "82.22.99.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 06",
+      "server": "217.12.210.29",
+      "server_port": 443,
+      "uuid": "ea536de8-b654-44f4-b5f4-64f21d4c74a4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I",
+          "short_id": "7c6ddbd9d5a814ad"
+        }
       }
     },
     {
