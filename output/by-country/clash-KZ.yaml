@@ -12,16 +12,16 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
-  server: 5.180.52.135
-  port: 443
+  server: 136.176.125.6
+  port: 11371
   udp: true
-  type: vless
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: kz1.yndx-game.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
   server: 38.107.234.57
   port: 8443
@@ -34,6 +34,17 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
+  server: 5.180.52.135
+  port: 443
+  udp: true
+  type: vless
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kz1.yndx-game.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -42,6 +53,7 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -50,5 +62,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04
 rules:
 - MATCH,PROXIES

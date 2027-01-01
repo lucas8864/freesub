@@ -19,20 +19,20 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 03
-  server: 95.129.236.176
+  server: 91.215.42.128
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: cdn.playremote.stream
+  servername: cdn.dobrotogether.fun
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.playremote.stream
+      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select

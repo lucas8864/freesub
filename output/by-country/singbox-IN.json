@@ -4,8 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇮🇳 印度 (India) 01",
+      "server": "155.117.141.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 02",
       "server": "155.117.141.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -15,7 +28,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -26,7 +39,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02",
+      "tag": "🇮🇳 印度 (India) 03",
       "server": "155.117.141.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -47,7 +60,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 03",
+      "tag": "🇮🇳 印度 (India) 04",
       "server": "155.117.141.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -60,8 +73,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 04",
-      "server": "155.117.141.8",
+      "tag": "🇮🇳 印度 (India) 05",
+      "server": "155.117.141.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -73,21 +86,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 05",
-      "server": "155.117.141.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇮🇳 印度 (India) 06",
-      "server": "155.117.141.17",
+      "server": "155.117.141.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",

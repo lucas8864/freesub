@@ -12,20 +12,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02",
-      "server": "5.180.52.135",
-      "server_port": 443,
-      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
-      "flow": "xtls-rprx-vision",
+      "server": "136.176.125.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "kz1.yndx-game.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -45,13 +41,35 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04",
+      "server": "5.180.52.135",
+      "server_port": 443,
+      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kz1.yndx-game.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04"
       ]
     },
     {
@@ -60,7 +78,8 @@
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

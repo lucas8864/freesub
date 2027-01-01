@@ -14,7 +14,7 @@
     {
       "type": "vmess",
       "tag": "🇪🇬 埃及 (Egypt) 02",
-      "server": "87.83.235.8",
+      "server": "87.83.235.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -38,27 +38,13 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇪🇬 埃及 (Egypt) 04",
-      "server": "87.83.235.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇬 埃及 (Egypt) 01",
         "🇪🇬 埃及 (Egypt) 02",
-        "🇪🇬 埃及 (Egypt) 03",
-        "🇪🇬 埃及 (Egypt) 04"
+        "🇪🇬 埃及 (Egypt) 03"
       ]
     },
     {
@@ -67,8 +53,7 @@
       "outbounds": [
         "🇪🇬 埃及 (Egypt) 01",
         "🇪🇬 埃及 (Egypt) 02",
-        "🇪🇬 埃及 (Egypt) 03",
-        "🇪🇬 埃及 (Egypt) 04"
+        "🇪🇬 埃及 (Egypt) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

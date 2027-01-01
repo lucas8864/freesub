@@ -27,8 +27,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 02",
-      "server": "82.110.49.6",
-      "server_port": 11371,
+      "server": "82.110.49.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -61,8 +61,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 04",
-      "server": "82.110.49.17",
-      "server_port": 1270,
+      "server": "82.110.49.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -74,7 +74,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 05",
-      "server": "82.110.49.15",
+      "server": "82.110.49.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -106,6 +106,20 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 07",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "transport": {
+        "type": "ws",
+        "path": "/yay",
+        "headers": {
+          "Host": "d37bawnvqx75hf.cloudfront.net"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -115,7 +129,8 @@
         "🇹🇭 泰国 (Thailand) 03",
         "🇹🇭 泰国 (Thailand) 04",
         "🇹🇭 泰国 (Thailand) 05",
-        "🇹🇭 泰国 (Thailand) 06"
+        "🇹🇭 泰国 (Thailand) 06",
+        "🇹🇭 泰国 (Thailand) 07"
       ]
     },
     {
@@ -127,7 +142,8 @@
         "🇹🇭 泰国 (Thailand) 03",
         "🇹🇭 泰国 (Thailand) 04",
         "🇹🇭 泰国 (Thailand) 05",
-        "🇹🇭 泰国 (Thailand) 06"
+        "🇹🇭 泰国 (Thailand) 06",
+        "🇹🇭 泰国 (Thailand) 07"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
