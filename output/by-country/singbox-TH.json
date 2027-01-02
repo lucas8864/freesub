@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 01",
-      "server": "82.110.49.16",
+      "server": "82.110.49.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -38,29 +38,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 03",
-      "server": "82.110.49.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 04",
+      "tag": "🇹🇭 泰国 (Thailand) 03",
       "server": "82.110.49.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -69,6 +48,27 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 04",
+      "server": "82.110.49.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
@@ -85,27 +85,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 06",
-      "server": "103.27.202.82",
-      "server_port": 443,
-      "uuid": "b44f9be6-c8e0-4cc9-8d5e-b63976d16e22",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw",
-          "short_id": "4cb9141a44121f49"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -114,8 +93,7 @@
         "🇹🇭 泰国 (Thailand) 02",
         "🇹🇭 泰国 (Thailand) 03",
         "🇹🇭 泰国 (Thailand) 04",
-        "🇹🇭 泰国 (Thailand) 05",
-        "🇹🇭 泰国 (Thailand) 06"
+        "🇹🇭 泰国 (Thailand) 05"
       ]
     },
     {
@@ -126,8 +104,7 @@
         "🇹🇭 泰国 (Thailand) 02",
         "🇹🇭 泰国 (Thailand) 03",
         "🇹🇭 泰国 (Thailand) 04",
-        "🇹🇭 泰国 (Thailand) 05",
-        "🇹🇭 泰国 (Thailand) 06"
+        "🇹🇭 泰国 (Thailand) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

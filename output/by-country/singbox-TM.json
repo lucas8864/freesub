@@ -4,12 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇹🇲 TM 01",
-      "server": "212.60.154.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "212.60.154.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
@@ -25,40 +30,12 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇲 TM 03",
-      "server": "212.60.154.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇲 TM 04",
-      "server": "212.60.154.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇲 TM 01",
-        "🇹🇲 TM 02",
-        "🇹🇲 TM 03",
-        "🇹🇲 TM 04"
+        "🇹🇲 TM 02"
       ]
     },
     {
@@ -66,9 +43,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇲 TM 01",
-        "🇹🇲 TM 02",
-        "🇹🇲 TM 03",
-        "🇹🇲 TM 04"
+        "🇹🇲 TM 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

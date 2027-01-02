@@ -25,28 +25,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 02 (家宽)",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽)",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽)",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
       "server": "103.225.22.54",
       "server_port": 56780,
       "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
@@ -60,14 +40,34 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽)",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽)",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇭🇰 中国香港 (Hong Kong) 01 (家宽)",
-        "🇻🇳 越南 (Vietnam) 02 (家宽)",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽)",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽)"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+        "🇻🇳 越南 (Vietnam) 03 (家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽)"
       ]
     },
     {
@@ -75,9 +75,9 @@
       "tag": "auto",
       "outbounds": [
         "🇭🇰 中国香港 (Hong Kong) 01 (家宽)",
-        "🇻🇳 越南 (Vietnam) 02 (家宽)",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽)",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽)"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽)",
+        "🇻🇳 越南 (Vietnam) 03 (家宽)",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
